@@ -42,10 +42,9 @@ h1{margin:0;line-height:.88;text-shadow:0 0 40px rgba(80,140,255,.5)}
 h1 .f{display:block;font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(46px,9vw,108px);letter-spacing:.06em}
 h1 .o{display:block;font-family:Oswald,sans-serif;font-weight:600;font-size:clamp(130px,26vw,300px);line-height:.92}
 
-.stage{position:relative;max-width:1180px;margin:-2vw auto 0;padding:0 10px}
-.stage img{display:block;width:100%;height:auto;
- -webkit-mask-image:radial-gradient(ellipse 52% 68% at 50% 45%,#000 48%,transparent 100%);
- mask-image:radial-gradient(ellipse 52% 68% at 50% 45%,#000 48%,transparent 100%)}
+.stage{position:relative;max-width:1180px;margin:-1vw auto 0;padding:0 10px;z-index:0}
+.stage img{display:block;width:100%;height:auto}
+h1{position:relative;z-index:2}
 .names{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:20px;max-width:1180px;margin:-11vw auto 0;padding:0 26px;position:relative;z-index:2}
 .nm{text-align:left}
 .nm.r{text-align:right}
@@ -62,8 +61,9 @@ h1 .o{display:block;font-family:Oswald,sans-serif;font-weight:600;font-size:clam
 .soon{display:inline-block;margin-top:24px;padding:14px 30px;border:1px solid #5d93ff;border-radius:999px;
  font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:14px;background:rgba(30,80,220,.25);box-shadow:0 0 30px rgba(60,120,255,.35)}
 @media(max-width:760px){
- .stage{margin-top:-4vw}
+ .stage{margin-top:2px}
  .stage{padding:0}
+ .stage img{width:140%;max-width:none;margin-left:-20%}
  .names{grid-template-columns:1fr 1fr;margin-top:-2vw;padding:0 16px;gap:12px}
  .nm small{font-size:15px}
  .nm .a{font-size:22px}
@@ -77,7 +77,7 @@ h1 .o{display:block;font-family:Oswald,sans-serif;font-weight:600;font-size:clam
   <span class="bh">ב"ה</span>
   <p class="kicker serif">Celebrating the<br>Jewish People as</p>
   <h1><span class="f">FOREVER</span><span class="o silver">ONE</span></h1>
-  <div class="stage"><img src="img/stage.jpg" alt="Avraham Fried and Yaniv Hayun on stage beside a vintage microphone" width="1272" height="382"></div>
+  <div class="stage"><img src="img/stage.webp" alt="Avraham Fried and Yaniv Hayun on stage beside a vintage microphone" width="1272" height="382"></div>
   <div class="names">
     <div class="nm">
       <small>Through song with<br>Jewish superstar</small>
