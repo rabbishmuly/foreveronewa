@@ -3,24 +3,110 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Forever One Seattle - Coming Soon</title>
-<meta name="description" content="Forever One: a night of music, inspiration and Jewish unity in Seattle. Details and tickets coming soon.">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;800;900&display=swap" rel="stylesheet">
+<title>Forever One | Avraham Fried and Yaniv Hayun | Seattle, January 17, 2027</title>
+<meta name="description" content="Celebrating the Jewish People as Forever One. Avraham Fried in song and Yaniv Hayun, the heroic Israeli plumber from the flydubai plane. Sunday, January 17, 2027 at The Westin Seattle.">
+<meta property="og:title" content="Forever One | Seattle, January 17, 2027">
+<meta property="og:description" content="Avraham Fried and Yaniv Hayun. Sunday, January 17, 2027, The Westin Seattle. Tickets coming soon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@500;700;800&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;display:grid;place-items:center;background:#1438c8;color:#fff;font:18px/1.6 Archivo,system-ui,sans-serif;text-align:center;padding:24px}
-h1{font-size:clamp(48px,10vw,110px);line-height:1;margin:0 0 16px;font-weight:900;letter-spacing:-2px}
-h1 span{color:#ff4b3e}
-p{max-width:34ch;margin:0 auto 10px;font-size:clamp(18px,2.5vw,22px)}
-.soon{display:inline-block;margin-top:22px;background:#ff4b3e;padding:12px 26px;border-radius:999px;font-weight:800}
+html{scroll-behavior:smooth}
+body{margin:0;background:#020818;color:#fff;font:17px/1.6 Montserrat,system-ui,sans-serif;overflow-x:hidden}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+.bh{position:absolute;top:16px;left:20px;font-size:15px;opacity:.85;font-family:"Cormorant Garamond",serif;direction:rtl;z-index:2}
+.line{height:1px;background:linear-gradient(90deg,transparent,#3c7bff,transparent);margin:0 auto;max-width:720px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.hero{position:relative;min-height:100vh;display:grid;place-items:center;text-align:center;padding:70px 20px 60px;overflow:hidden;
+ background:
+  radial-gradient(ellipse 60% 45% at 50% 38%,rgba(40,110,255,.45),transparent 70%),
+  repeating-linear-gradient(90deg,rgba(0,0,0,.35) 0 18px,rgba(30,80,200,.10) 40px,rgba(0,0,0,.35) 70px),
+  linear-gradient(180deg,#05123a 0%,#071a55 45%,#020818 100%)}
+.hero::before,.hero::after{content:"";position:absolute;top:-10%;width:38%;height:120%;pointer-events:none;
+ background:linear-gradient(180deg,rgba(120,170,255,.35),transparent 75%);filter:blur(18px);animation:beam 9s ease-in-out infinite alternate}
+.hero::before{left:-6%;transform:rotate(22deg);transform-origin:top}
+.hero::after{right:-6%;transform:rotate(-22deg);transform-origin:top;animation-delay:-4s}
+@keyframes beam{from{opacity:.55}to{opacity:1}}
+.hero>div{position:relative;z-index:1}
+.kicker{font-size:clamp(20px,3.2vw,32px);letter-spacing:.32em;line-height:1.35;margin:0 0 8px;font-weight:500}
+h1{margin:0;line-height:.9;text-shadow:0 0 40px rgba(80,140,255,.55)}
+h1 .f{display:block;font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(48px,10vw,118px);letter-spacing:.06em}
+h1 .o{display:block;font-family:Oswald,sans-serif;font-weight:600;font-size:clamp(150px,32vw,360px);line-height:.95;
+ background:linear-gradient(180deg,#ffffff 30%,#c9d6f2);-webkit-background-clip:text;background-clip:text;color:transparent}
+.rebbe{margin:26px 0 24px}
+.rebbe small{display:block;font-size:clamp(17px,2.2vw,22px);letter-spacing:.08em}
+.rebbe b{display:block;font-weight:600;font-size:clamp(28px,4.4vw,42px);line-height:1.15}
+.rebbe span{display:block;font-size:clamp(14px,1.8vw,18px);letter-spacing:.22em;opacity:.9}
+.when{font-weight:700;font-size:clamp(20px,3vw,30px);letter-spacing:.08em;line-height:1.4;margin:22px 0 4px}
+.when i{display:block;font-style:normal;opacity:.6;font-weight:500;line-height:.9}
+.soon{display:inline-block;margin-top:26px;padding:14px 30px;border:1px solid #5d93ff;border-radius:999px;
+ font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:14px;background:rgba(30,80,220,.25);box-shadow:0 0 30px rgba(60,120,255,.35)}
 </style>
 </head>
 <body>
-<main>
-<h1>FOREVER <span>ONE</span></h1>
-<p>A night of music, inspiration and Jewish unity in Seattle.</p>
-<p>Featuring Avraham Fried in concert.</p>
-<div class="soon">Details and tickets coming soon</div>
-</main>
+
+<header class="hero">
+  <span class="bh">ב"ה</span>
+  <div>
+    <p class="kicker serif">Celebrating the<br>Jewish People as</p>
+    <h1><span class="f">FOREVER</span><span class="o">ONE</span></h1>
+    <div class="line"></div>
+    <div class="rebbe serif">
+      <small>Inspired by the</small>
+      <b>Lubavitcher Rebbe</b>
+      <span>in his 77th year of leadership</span>
+    </div>
+    <div class="line"></div>
+    <p class="when">Sunday, January 17, 2027<i>|</i>The Westin Seattle</p>
+    <div class="soon">More details and tickets coming soon</div>
+  </div>
+</header>
+
+<style>
+.guests{padding:90px 0 90px;background:linear-gradient(180deg,#020818,#061648 60%,#020818)}
+.guests h2{text-align:center;font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(22px,3vw,30px);letter-spacing:.25em;margin:0 0 50px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.g{position:relative;padding:38px 30px;border-radius:18px;background:radial-gradient(ellipse at top,rgba(60,120,255,.28),rgba(5,18,58,.6) 70%);border:1px solid rgba(93,147,255,.25)}
+.g .lead{font-family:"Cormorant Garamond",serif;font-size:21px;opacity:.9;margin:0}
+.g .first{font-family:Oswald,sans-serif;font-size:clamp(30px,4vw,42px);line-height:1;text-transform:uppercase;margin-top:8px}
+.g .last{font-family:Oswald,sans-serif;font-size:clamp(64px,9vw,104px);line-height:.95;text-transform:uppercase;font-weight:600;
+ background:linear-gradient(180deg,#fff 35%,#bfcbe8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.g p.d{margin:16px 0 0;opacity:.85;font-size:16px}
+@media(max-width:760px){.pair{grid-template-columns:1fr}}
+</style>
+<section class="guests">
+  <div class="wrap">
+    <h2>AN EVENING OF SONG AND INSPIRATION</h2>
+    <div class="pair">
+      <article class="g">
+        <p class="lead">Through song with Jewish superstar</p>
+        <div class="first">Avraham</div>
+        <div class="last">Fried</div>
+        <p class="d">The beloved voice of Jewish music, live in concert in Seattle.</p>
+      </article>
+      <article class="g">
+        <p class="lead">And inspiration from</p>
+        <div class="first">Yaniv</div>
+        <div class="last">Hayun</div>
+        <p class="d">The heroic Israeli plumber from the flydubai plane, sharing his story in person.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{border-top:1px solid rgba(93,147,255,.25);padding:36px 0 44px;text-align:center}
+footer .t{font-family:Oswald,sans-serif;font-size:26px;letter-spacing:.12em}
+footer p{margin:6px 0 0;opacity:.75;font-size:15px}
+</style>
+<footer>
+  <div class="wrap">
+    <div class="t">FOREVER ONE</div>
+    <p>Sunday, January 17, 2027 · The Westin Seattle</p>
+    <p>ForeverOneWA.com</p>
+  </div>
+</footer>
+
 </body>
 </html>
