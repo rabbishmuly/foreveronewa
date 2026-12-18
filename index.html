@@ -15,65 +15,104 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:#020818;color:#fff;font:17px/1.6 Montserrat,system-ui,sans-serif;overflow-x:hidden}
 .serif{font-family:"Cormorant Garamond",Georgia,serif}
-.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
-.bh{position:absolute;top:16px;left:20px;font-size:15px;opacity:.85;font-family:"Cormorant Garamond",serif;direction:rtl;z-index:2}
+.cond{font-family:Oswald,"Arial Narrow",sans-serif;text-transform:uppercase}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
 .line{height:1px;background:linear-gradient(90deg,transparent,#3c7bff,transparent);margin:0 auto;max-width:720px}
+.silver{background:linear-gradient(180deg,#fff 35%,#c4d0ec);-webkit-background-clip:text;background-clip:text;color:transparent}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
-.hero{position:relative;min-height:100vh;display:grid;place-items:center;text-align:center;padding:70px 20px 60px;overflow:hidden;
- background:
-  radial-gradient(ellipse 60% 45% at 50% 38%,rgba(40,110,255,.45),transparent 70%),
-  repeating-linear-gradient(90deg,rgba(0,0,0,.35) 0 18px,rgba(30,80,200,.10) 40px,rgba(0,0,0,.35) 70px),
-  linear-gradient(180deg,#05123a 0%,#071a55 45%,#020818 100%)}
-.hero::before,.hero::after{content:"";position:absolute;top:-10%;width:38%;height:120%;pointer-events:none;
- background:linear-gradient(180deg,rgba(120,170,255,.35),transparent 75%);filter:blur(18px);animation:beam 9s ease-in-out infinite alternate}
-.hero::before{left:-6%;transform:rotate(22deg);transform-origin:top}
-.hero::after{right:-6%;transform:rotate(-22deg);transform-origin:top;animation-delay:-4s}
-@keyframes beam{from{opacity:.55}to{opacity:1}}
-.hero>div{position:relative;z-index:1}
-.kicker{font-size:clamp(20px,3.2vw,32px);letter-spacing:.32em;line-height:1.35;margin:0 0 8px;font-weight:500}
-h1{margin:0;line-height:.9;text-shadow:0 0 40px rgba(80,140,255,.55)}
-h1 .f{display:block;font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(48px,10vw,118px);letter-spacing:.06em}
-h1 .o{display:block;font-family:Oswald,sans-serif;font-weight:600;font-size:clamp(150px,32vw,360px);line-height:.95;
- background:linear-gradient(180deg,#ffffff 30%,#c9d6f2);-webkit-background-clip:text;background-clip:text;color:transparent}
-.rebbe{margin:26px 0 24px}
-.rebbe small{display:block;font-size:clamp(17px,2.2vw,22px);letter-spacing:.08em}
-.rebbe b{display:block;font-weight:600;font-size:clamp(28px,4.4vw,42px);line-height:1.15}
-.rebbe span{display:block;font-size:clamp(14px,1.8vw,18px);letter-spacing:.22em;opacity:.9}
-.when{font-weight:700;font-size:clamp(20px,3vw,30px);letter-spacing:.08em;line-height:1.4;margin:22px 0 4px}
-.when i{display:block;font-style:normal;opacity:.6;font-weight:500;line-height:.9}
-.soon{display:inline-block;margin-top:26px;padding:14px 30px;border:1px solid #5d93ff;border-radius:999px;
- font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:14px;background:rgba(30,80,220,.25);box-shadow:0 0 30px rgba(60,120,255,.35)}
 </style>
 </head>
 <body>
 
+<style>
+.hero{position:relative;text-align:center;padding:64px 0 70px;overflow:hidden;
+ background:
+  radial-gradient(ellipse 55% 40% at 50% 30%,rgba(40,110,255,.45),transparent 70%),
+  repeating-linear-gradient(90deg,rgba(0,0,0,.35) 0 18px,rgba(30,80,200,.10) 40px,rgba(0,0,0,.35) 70px),
+  linear-gradient(180deg,#05123a 0%,#071a55 50%,#020818 100%)}
+.hero::before,.hero::after{content:"";position:absolute;top:-10%;width:36%;height:90%;pointer-events:none;
+ background:linear-gradient(180deg,rgba(120,170,255,.32),transparent 75%);filter:blur(18px);animation:beam 9s ease-in-out infinite alternate}
+.hero::before{left:-6%;transform:rotate(22deg);transform-origin:top}
+.hero::after{right:-6%;transform:rotate(-22deg);transform-origin:top;animation-delay:-4s}
+@keyframes beam{from{opacity:.5}to{opacity:1}}
+.hero>*{position:relative;z-index:1}
+.bh{position:absolute;top:16px;left:20px;font-size:15px;opacity:.85;font-family:"Cormorant Garamond",serif;direction:rtl;z-index:3}
+.kicker{font-size:clamp(19px,3vw,30px);letter-spacing:.32em;line-height:1.35;margin:0 0 6px;font-weight:500}
+h1{margin:0;line-height:.88;text-shadow:0 0 40px rgba(80,140,255,.5)}
+h1 .f{display:block;font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(46px,9vw,108px);letter-spacing:.06em}
+h1 .o{display:block;font-family:Oswald,sans-serif;font-weight:600;font-size:clamp(130px,26vw,300px);line-height:.92}
+
+.stage{position:relative;max-width:1180px;margin:-2vw auto 0;padding:0 10px}
+.stage img{display:block;width:100%;height:auto;
+ -webkit-mask-image:radial-gradient(ellipse 52% 68% at 50% 45%,#000 48%,transparent 100%);
+ mask-image:radial-gradient(ellipse 52% 68% at 50% 45%,#000 48%,transparent 100%)}
+.names{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:20px;max-width:1180px;margin:-11vw auto 0;padding:0 26px;position:relative;z-index:2}
+.nm{text-align:left}
+.nm.r{text-align:right}
+.nm small{display:block;font-family:"Cormorant Garamond",serif;font-size:clamp(16px,1.9vw,22px);line-height:1.25;opacity:.92}
+.nm .a{display:block;font-family:Oswald,sans-serif;font-size:clamp(26px,3.6vw,44px);line-height:1;margin-top:6px;text-transform:uppercase}
+.nm .b{display:block;font-family:Oswald,sans-serif;font-weight:600;font-size:clamp(58px,8.4vw,112px);line-height:.92;text-transform:uppercase;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+.nm em{display:block;font-style:normal;font-size:clamp(13px,1.4vw,16px);margin-top:8px;opacity:.9;line-height:1.35}
+.rebbe{text-align:center;padding-bottom:6px}
+.rebbe small{display:block;font-size:clamp(16px,2vw,22px);letter-spacing:.08em}
+.rebbe b{display:block;font-weight:600;font-size:clamp(24px,3.4vw,40px);line-height:1.15;white-space:nowrap}
+.rebbe span{display:block;font-size:clamp(12px,1.4vw,16px);letter-spacing:.2em;opacity:.9}
+.when{font-weight:700;font-size:clamp(20px,3vw,30px);letter-spacing:.08em;line-height:1.4;margin:34px 0 4px}
+.when i{display:block;font-style:normal;opacity:.6;font-weight:500;line-height:.9}
+.soon{display:inline-block;margin-top:24px;padding:14px 30px;border:1px solid #5d93ff;border-radius:999px;
+ font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:14px;background:rgba(30,80,220,.25);box-shadow:0 0 30px rgba(60,120,255,.35)}
+@media(max-width:760px){
+ .stage{margin-top:-4vw}
+ .stage{padding:0}
+ .names{grid-template-columns:1fr 1fr;margin-top:-2vw;padding:0 16px;gap:12px}
+ .nm small{font-size:15px}
+ .nm .a{font-size:22px}
+ .nm .b{font-size:46px}
+ .nm em{font-size:12px}
+ .rebbe{grid-column:1/-1;order:3;margin-top:22px}
+ .rebbe b{white-space:normal}
+}
+</style>
 <header class="hero">
   <span class="bh">ב"ה</span>
-  <div>
-    <p class="kicker serif">Celebrating the<br>Jewish People as</p>
-    <h1><span class="f">FOREVER</span><span class="o">ONE</span></h1>
-    <div class="line"></div>
+  <p class="kicker serif">Celebrating the<br>Jewish People as</p>
+  <h1><span class="f">FOREVER</span><span class="o silver">ONE</span></h1>
+  <div class="stage"><img src="img/stage.jpg" alt="Avraham Fried and Yaniv Hayun on stage beside a vintage microphone" width="1272" height="382"></div>
+  <div class="names">
+    <div class="nm">
+      <small>Through song with<br>Jewish superstar</small>
+      <span class="a silver">Avraham</span>
+      <span class="b silver">Fried</span>
+    </div>
     <div class="rebbe serif">
       <small>Inspired by the</small>
       <b>Lubavitcher Rebbe</b>
       <span>in his 77th year of leadership</span>
     </div>
-    <div class="line"></div>
-    <p class="when">Sunday, January 17, 2027<i>|</i>The Westin Seattle</p>
-    <div class="soon">More details and tickets coming soon</div>
+    <div class="nm r">
+      <small>And inspiration from</small>
+      <span class="a silver">Yaniv</span>
+      <span class="b silver">Hayun</span>
+      <em>Heroic Israeli plumber<br>from the flydubai plane</em>
+    </div>
   </div>
+  <div class="line" style="margin-top:40px"></div>
+  <p class="when">Sunday, January 17, 2027<i>|</i>The Westin Seattle</p>
+  <div class="soon">More details and tickets coming soon</div>
 </header>
 
 <style>
-.guests{padding:90px 0 60px;background:linear-gradient(180deg,#020818,#061648 60%,#020818)}
+.guests{padding:90px 0;background:linear-gradient(180deg,#020818,#061648 55%,#020818)}
 .guests h2{text-align:center;font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(22px,3vw,30px);letter-spacing:.25em;margin:0 0 50px}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-.g{position:relative;padding:38px 30px;border-radius:18px;background:radial-gradient(ellipse at top,rgba(60,120,255,.28),rgba(5,18,58,.6) 70%);border:1px solid rgba(93,147,255,.25)}
-.g .lead{font-family:"Cormorant Garamond",serif;font-size:21px;opacity:.9;margin:0}
-.g .first{font-family:Oswald,sans-serif;font-size:clamp(30px,4vw,42px);line-height:1;text-transform:uppercase;margin-top:8px}
-.g .last{font-family:Oswald,sans-serif;font-size:clamp(64px,9vw,104px);line-height:.95;text-transform:uppercase;font-weight:600;
- background:linear-gradient(180deg,#fff 35%,#bfcbe8);-webkit-background-clip:text;background-clip:text;color:transparent}
-.g p.d{margin:16px 0 0;opacity:.85;font-size:16px}
+.g{border-radius:20px;overflow:hidden;background:#061440;border:1px solid rgba(93,147,255,.28);box-shadow:0 20px 60px rgba(20,70,220,.25)}
+.g .ph{aspect-ratio:4/3;overflow:hidden;position:relative}
+.g .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.g .ph::after{content:"";position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(180deg,transparent,#061440)}
+.g .tx{padding:4px 30px 34px;margin-top:-56px;position:relative}
+.g .lead{font-family:"Cormorant Garamond",serif;font-size:21px;margin:0;opacity:.95}
+.g .nm2{font-family:Oswald,sans-serif;font-weight:600;font-size:clamp(46px,6vw,70px);line-height:1;text-transform:uppercase}
+.g p.d{margin:12px 0 0;opacity:.85;font-size:16px}
 @media(max-width:760px){.pair{grid-template-columns:1fr}}
 </style>
 <section class="guests">
@@ -81,30 +120,36 @@ h1 .o{display:block;font-family:Oswald,sans-serif;font-weight:600;font-size:clam
     <h2>AN EVENING OF SONG AND INSPIRATION</h2>
     <div class="pair">
       <article class="g">
-        <p class="lead">Through song with Jewish superstar</p>
-        <div class="first">Avraham</div>
-        <div class="last">Fried</div>
-        <p class="d">The beloved voice of Jewish music, live in concert in Seattle.</p>
+        <div class="ph"><img src="img/fried.jpg" alt="Avraham Fried" width="510" height="372" loading="lazy" style="object-position:50% 20%"></div>
+        <div class="tx">
+          <p class="lead">Through song with Jewish superstar</p>
+          <div class="nm2 silver">Avraham Fried</div>
+          <p class="d">The beloved voice of Jewish music, live in concert in Seattle.</p>
+        </div>
       </article>
       <article class="g">
-        <p class="lead">And inspiration from</p>
-        <div class="first">Yaniv</div>
-        <div class="last">Hayun</div>
-        <p class="d">The heroic Israeli plumber from the flydubai plane, sharing his story in person.</p>
+        <div class="ph"><img src="img/hayun.jpg" alt="Yaniv Hayun" width="450" height="354" loading="lazy" style="object-position:40% 25%"></div>
+        <div class="tx">
+          <p class="lead">And inspiration from</p>
+          <div class="nm2 silver">Yaniv Hayun</div>
+          <p class="d">The heroic Israeli plumber from the flydubai plane, sharing his story in person.</p>
+        </div>
       </article>
     </div>
   </div>
 </section>
 
 <style>
-.flyer{padding:10px 0 90px;text-align:center}
-.flyer img{width:min(620px,100%);height:auto;border-radius:14px;box-shadow:0 20px 70px rgba(40,100,255,.35);display:block;margin:0 auto}
-.flyer p{opacity:.8;margin:18px 0 0;font-size:15px}
+.date{text-align:center;padding:20px 0 90px}
+.date .big{font-family:Oswald,sans-serif;font-size:clamp(40px,6vw,72px);line-height:1;text-transform:uppercase}
+.date p{margin:10px 0 0;font-size:clamp(18px,2.4vw,24px);font-weight:700;letter-spacing:.06em}
 </style>
-<section class="flyer">
+<section class="date">
   <div class="wrap">
-    <img src="flyer.jpg" alt="Forever One flyer: Avraham Fried and Yaniv Hayun, Sunday, January 17, 2027, The Westin Seattle" width="1312" height="1632" loading="lazy">
-    <p>Share the flyer with friends and family.</p>
+    <div class="line" style="margin-bottom:46px"></div>
+    <div class="big silver">Sunday, January 17, 2027</div>
+    <p>The Westin Seattle</p>
+    <div class="soon">More details and tickets coming soon</div>
   </div>
 </section>
 
