@@ -46,6 +46,7 @@ body{margin:0;background:var(--night);color:#fff;font:16px/1.55 Montserrat,syste
 .hero .dust{position:absolute;inset:0;pointer-events:none}
 .hero .dust i{position:absolute;top:102%;border-radius:50%;background:rgba(170,210,255,.6);animation:drift linear infinite}
 .bh{position:absolute;right:20px;top:14px;margin:0;font-size:16px;opacity:.85;z-index:9}
+@media (max-aspect-ratio:1/1){.bh{font-size:11px;right:12px;top:10px}}
 /* the stage keeps the exact composition at any size: 1440x900 units on wide screens, 390x844 on tall ones */
 .stage{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);--u:min(calc(100vw / 1440),calc(100vh / 900))}
 .stage.d{width:calc(1440 * var(--u));height:calc(900 * var(--u))}
@@ -61,7 +62,7 @@ body{margin:0;background:var(--night);color:#fff;font:16px/1.55 Montserrat,syste
 .pres2{animation:rise 1s ease .1s both}
 .title .pres text{font-family:Montserrat,sans-serif;font-weight:800;font-size:40px;fill:var(--ice)}
 .title .fv text{font-family:Montserrat,sans-serif;font-weight:900;font-size:182px;fill:url(#fvg)}
-.title .one{display:block;font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;line-height:.8;letter-spacing:-.01em;
+.title .one{display:block;font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;line-height:1;padding:.04em 0 .02em;margin-bottom:-.2em;
  background:linear-gradient(100deg,#e8eef8 0 40%,#fff 48%,#9ec7ff 52%,#e8eef8 60%) 160% 0/260% 100%;-webkit-background-clip:text;background-clip:text;color:#eef3fb;-webkit-text-fill-color:transparent;
  filter:drop-shadow(0 0 36px rgba(60,140,255,.45));animation:glint 6s ease-in-out 1.8s infinite}
 .tag{z-index:3;font-weight:800;letter-spacing:.04em;line-height:1.38;color:#e6efff;animation:rise 1s ease .7s both}
@@ -95,7 +96,7 @@ body{margin:0;background:var(--night);color:#fff;font:16px/1.55 Montserrat,syste
     <h1 class="title" style="left:calc(108*var(--u));top:calc(46*var(--u))" aria-label="The Chabad Centers of WA State present Forever One">
       <svg class="pres" viewBox="0 0 1000 52" aria-hidden="true" style="margin-bottom:calc(16*var(--u))"><text x="0" y="44" textLength="1000" lengthAdjust="spacing">THE CHABAD CENTERS OF WA STATE PRESENT</text></svg>
       <svg class="fv" viewBox="0 0 1000 132" aria-hidden="true"><text x="0" y="131" textLength="1000" lengthAdjust="spacingAndGlyphs">FOREVER</text></svg>
-      <span class="one u" style="--fs:430;margin-top:calc(26*var(--u))" aria-hidden="true">ONE</span>
+      <span class="one u" style="--fs:430;margin-top:calc(-34*var(--u))" aria-hidden="true">ONE</span>
     </h1>
     <p class="tag u" style="--fs:22;left:calc(112*var(--u));top:calc(572*var(--u))">AN EVENING OF SONG, JEWISH PRIDE,<br>COURAGE &amp; UNITY</p>
     <img class="py" src="img/stage_yaniv.webp" alt="Yaniv Hayun" width="760" height="702" style="left:calc(384*var(--u));top:calc(616*var(--u));width:calc(230*var(--u))">
@@ -124,7 +125,7 @@ body{margin:0;background:var(--night);color:#fff;font:16px/1.55 Montserrat,syste
     <svg class="pres2" viewBox="0 0 1000 52" aria-hidden="true" style="left:calc(22*var(--u));right:calc(22*var(--u));top:calc(46*var(--u));width:calc(346*var(--u));height:auto;overflow:visible;z-index:3"><text x="0" y="44" textLength="1000" lengthAdjust="spacing">THE CHABAD CENTERS OF WA STATE PRESENT</text></svg>
     <h1 class="title" style="left:calc(22*var(--u));top:calc(76*var(--u))" aria-label="The Chabad Centers of WA State present Forever One">
       <svg class="fv" viewBox="0 0 1000 132" aria-hidden="true"><text x="0" y="131" textLength="1000" lengthAdjust="spacingAndGlyphs">FOREVER</text></svg>
-      <span class="one u" style="--fs:196;margin-top:calc(10*var(--u))" aria-hidden="true">ONE</span>
+      <span class="one u" style="--fs:196;margin-top:calc(-17*var(--u))" aria-hidden="true">ONE</span>
     </h1>
     <p class="tag u" style="--fs:12;left:calc(262*var(--u));top:calc(150*var(--u))">AN EVENING<br>OF SONG,<br>JEWISH PRIDE,<br>COURAGE<br>&amp; UNITY</p>
     <img class="py" src="img/stage_yaniv.webp" alt="Yaniv Hayun" width="760" height="702" style="left:calc(10*var(--u));top:calc(484*var(--u));width:calc(158*var(--u))">
@@ -252,5 +253,22 @@ body{margin:0;background:var(--night);color:#fff;font:16px/1.55 Montserrat,syste
   <p class="d">SUNDAY, JANUARY 17, 2027 <i>·</i> <span>WESTIN SEATTLE</span></p>
 </footer>
 
+<script>
+{
+  const fit=()=>{
+    document.querySelectorAll('.title').forEach(t=>{
+      const o=t.querySelector('.one'); if(!o||!o.offsetWidth) return;
+      const cs=getComputedStyle(o);
+      const c=document.createElement('canvas').getContext('2d');
+      c.font=cs.fontWeight+' '+cs.fontSize+' '+cs.fontFamily;
+      const m=c.measureText('ONE');
+      const left=-m.actualBoundingBoxLeft, w=m.actualBoundingBoxLeft+m.actualBoundingBoxRight;
+      t.querySelectorAll('svg').forEach(s=>{s.style.minWidth='0';s.style.width=w+'px';s.style.marginLeft=left+'px'});
+    });
+  };
+  (document.fonts?document.fonts.ready:Promise.resolve()).then(fit);
+  addEventListener('resize',fit); addEventListener('load',fit);
+}
+</script>
 </body>
 </html>
