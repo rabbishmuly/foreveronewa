@@ -261,7 +261,8 @@ body{margin:0;background:var(--night);color:#fff;font:16px/1.55 Montserrat,syste
       const o=t.querySelector('.one'); if(!o||!o.offsetWidth) return;
       const cs=getComputedStyle(o);
       const O=ink('ONE',cs.fontWeight+' '+cs.fontSize+' '+cs.fontFamily);
-      const w=O.r-O.l;
+      const inset=(O.r-O.l)*0.022;          /* optical: round O reaches the edge at one point only */
+      const w=O.r-O.l-2*inset; O.l+=inset;
       t.querySelectorAll('svg').forEach(s=>{
         const tx=s.querySelector('text'), ts=getComputedStyle(tx);
         const fs=parseFloat(ts.fontSize);
