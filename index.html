@@ -39,10 +39,10 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 .one{--fs:min(51vw,66vh);position:relative;z-index:1;margin:.9vw 0 0;display:flex;align-items:flex-end;gap:.035em;font-family:"Barlow Condensed",sans-serif;font-weight:900;font-size:var(--fs);line-height:.74;color:var(--paper);letter-spacing:-.01em}
 .one .l{display:block;position:relative;z-index:2;background:linear-gradient(180deg,#ffffff 38%,#c4d0ec);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 0 30px rgba(70,130,255,.35))}
 .one svg{display:block;width:.735em;height:.735em;overflow:visible;margin-bottom:.012em;position:relative;z-index:1}
-.one circle{fill:none;stroke:url(#ring);transform-box:view-box;transform-origin:0 0;animation:ripple 1.5s cubic-bezier(.2,.7,.2,1) calc(.35s + var(--i) * 70ms) 1 both}
+.one circle{fill:none;stroke:url(#ring);transform-box:view-box;transform-origin:0 0;animation:ripple 3.2s cubic-bezier(.2,.7,.2,1) calc(.35s + var(--i) * 70ms) infinite both}
 .one circle.far{stroke:#5b93ff;stroke-linecap:round;stroke-dasharray:0 2.4;opacity:var(--o);animation-name:ripple-far}
-@keyframes ripple{0%{transform:scale(1);opacity:1}35%{transform:scale(1.045);opacity:.55}100%{transform:scale(1);opacity:1}}
-@keyframes ripple-far{0%{transform:scale(1)}35%{transform:scale(1.03)}100%{transform:scale(1)}}
+@keyframes ripple{0%{transform:scale(1);opacity:1}16%{transform:scale(1.045);opacity:.55}46%{transform:scale(1);opacity:1}100%{transform:scale(1);opacity:1}}
+@keyframes ripple-far{0%{transform:scale(1)}16%{transform:scale(1.03)}46%{transform:scale(1)}100%{transform:scale(1)}}
 
 /* the two voices and one microphone, standing in front of ONE */
 .duo{position:relative;z-index:4;width:min(80vw,150vh);margin-top:calc(min(80vw,150vh) * -.30)}
@@ -146,6 +146,8 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 .feat.b .tx{order:1;text-align:right}
 .feat.b .tx p.d{margin-left:auto}
 .feat.b .pic{order:2}
+.feat .pic.photo{border-radius:999px 999px 10px 10px;overflow:hidden;box-shadow:0 30px 60px rgba(10,26,74,.25);max-width:460px;justify-self:center;width:100%}
+.feat .pic.photo img{aspect-ratio:920/1030;object-fit:cover}
 .rule{height:3px;background:var(--navy);margin:70px 0 0}
 @media(max-width:820px){
  .dedic{min-height:0;padding:64px 24px 54px}
@@ -193,7 +195,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
   <section class="spread">
     <p class="kick">An evening of song and inspiration</p>
     <article class="feat a">
-      <div class="pic"><img src="img/fried_close.webp" alt="Avraham Fried, smiling" width="470" height="500" loading="lazy"></div>
+      <div class="pic photo"><img src="img/fried_photo.webp" alt="Avraham Fried, smiling" width="920" height="1030" loading="lazy"></div>
       <div class="tx">
         <p class="lead">In concert with Jewish superstar</p>
         <h2>Avraham<br>Fried</h2>
