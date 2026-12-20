@@ -35,8 +35,12 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
  background:radial-gradient(ellipse 42% 36% at 50% 70%,rgba(47,107,255,.40),transparent 72%),radial-gradient(ellipse 90% 80% at 50% 30%,#0b2170 0%,#061545 45%,var(--ink) 100%)}
 .bh{position:absolute;top:14px;right:18px;font-size:15px;color:var(--paper);opacity:.85;z-index:6}
 .kicker{position:relative;z-index:3;margin:0 0 .5vw;font-size:clamp(15px,1.5vw,22px);font-weight:500;letter-spacing:.08em;color:var(--mute)}
+.presents{position:relative;z-index:3;margin:0 0 .6vw;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:clamp(14px,1.35vw,20px);letter-spacing:.22em;text-transform:uppercase;color:var(--paper)}
+.one .ne{display:flex;align-items:flex-end;gap:.035em;position:relative}
+.one .fv{position:absolute;left:0;right:0;bottom:calc(100% + .045em);display:flex;justify-content:space-between;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:.17em;line-height:1;color:var(--paper);-webkit-text-fill-color:var(--paper)}
+.one .fv i{font-style:normal}
 .forever{position:relative;z-index:3;margin:0;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:clamp(26px,3.4vw,54px);letter-spacing:.32em;line-height:1;padding-left:.32em;color:var(--paper)}
-.one{--fs:min(51vw,66vh);position:relative;z-index:1;margin:.9vw 0 0;display:flex;align-items:flex-end;gap:.035em;font-family:"Barlow Condensed",sans-serif;font-weight:900;font-size:var(--fs);line-height:.74;color:var(--paper);letter-spacing:-.01em}
+.one{--fs:min(51vw,63vh);position:relative;z-index:1;margin:calc(var(--fs) * .17) 0 0;display:flex;align-items:flex-end;gap:.035em;font-family:"Barlow Condensed",sans-serif;font-weight:900;font-size:var(--fs);line-height:.74;color:var(--paper);letter-spacing:-.01em}
 .one .l{display:block;position:relative;z-index:2;background:linear-gradient(180deg,#ffffff 38%,#c4d0ec);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 0 30px rgba(70,130,255,.35))}
 .one svg{display:block;width:.735em;height:.735em;overflow:visible;margin-bottom:.012em;position:relative;z-index:1}
 .one circle{fill:none;stroke:url(#ring);transform-box:view-box;transform-origin:0 0;animation:ripple 3.2s cubic-bezier(.2,.7,.2,1) calc(.35s + var(--i) * 70ms) infinite both}
@@ -63,7 +67,8 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
  .poster{padding:40px 0 34px;min-height:100vh;min-height:100svh;justify-content:center}
  .when{margin-top:0}
  .forever{font-size:26px;letter-spacing:.3em}
- .one{--fs:47vw;margin-top:10px}
+ .one{--fs:47vw;margin-top:calc(47vw * .22)}
+ .presents{font-size:12.5px;letter-spacing:.16em;margin-bottom:6px}
  .duo{width:124vw;margin-top:-2vw}
  .duo .nm{transform:none;margin-top:0}
  .duo .nm.a{left:16vw;text-align:left}
@@ -78,8 +83,8 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 </style>
 <header class="poster">
   <span class="bh">ב"ה</span>
+  <p class="presents">The Chabad Centers of WA State present</p>
   <p class="kicker">Celebrating the Jewish People as</p>
-  <p class="forever">FOREVER</p>
   <h1 class="one" aria-label="Forever One">
     <svg viewBox="-50 -50 100 100" aria-hidden="true">
       <defs><linearGradient id="ring" gradientUnits="userSpaceOnUse" x1="-40" y1="-50" x2="40" y2="50"><stop offset="0" stop-color="#e4ecff"/><stop offset=".45" stop-color="#6fa2ff"/><stop offset="1" stop-color="#2f6bff"/></linearGradient></defs>
@@ -102,7 +107,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
       <circle r="22.5" stroke-width="1.8" style="--i:2"/>
       <circle r="20.1" stroke-width="1.7" style="--i:1"/>
       <circle r="17.8" stroke-width="1.6" style="--i:0"/>
-    </svg><span class="l">N</span><span class="l">E</span>
+    </svg><span class="ne"><span class="fv" aria-hidden="true"><i>F</i><i>O</i><i>R</i><i>E</i><i>V</i><i>E</i><i>R</i></span><span class="l">N</span><span class="l">E</span></span>
   </h1>
   <div class="duo">
     <img src="img/duo.webp" alt="Avraham Fried and Yaniv Hayun facing each other across a vintage microphone" width="1640" height="578">
