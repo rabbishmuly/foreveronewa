@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#020714;--red:#3d7dff;--paper:#ffffff;--ice:#e6edf9;--navy:#0a1a4a;--mute:#b9c6e6}
+:root{--ink:#020714;--red:#1e78ff;--paper:#ffffff;--ice:#e9eef8;--navy:#050f2c;--mute:#b4c3e6;--accent:#1e6ff0}
 *{box-sizing:border-box}
 html{background:var(--ink)}
 body{margin:0;background:var(--ink);color:var(--paper);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:hidden}
@@ -44,7 +44,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 .one .l{display:block;position:relative;z-index:2;background:linear-gradient(180deg,#ffffff 38%,#c4d0ec);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 0 30px rgba(70,130,255,.35))}
 .one svg{display:block;width:.735em;height:.735em;overflow:visible;margin-bottom:.012em;position:relative;z-index:1}
 .one circle{fill:none;stroke:url(#ring);transform-box:view-box;transform-origin:0 0;animation:ripple 3.2s cubic-bezier(.2,.7,.2,1) calc(.35s + var(--i) * 70ms) infinite both}
-.one circle.far{stroke:#5b93ff;stroke-linecap:round;stroke-dasharray:0 2.4;opacity:var(--o);animation-name:ripple-far}
+.one circle.far{stroke:#3f8cff;stroke-linecap:round;stroke-dasharray:0 2.4;opacity:var(--o);animation-name:ripple-far}
 @keyframes ripple{0%{transform:scale(1);opacity:1}16%{transform:scale(1.045);opacity:.55}46%{transform:scale(1);opacity:1}100%{transform:scale(1);opacity:1}}
 @keyframes ripple-far{0%{transform:scale(1)}16%{transform:scale(1.03)}46%{transform:scale(1)}100%{transform:scale(1)}}
 
@@ -86,7 +86,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
   <div class="comp">
     <h1 class="one" aria-label="Forever One">
     <svg viewBox="-50 -50 100 100" aria-hidden="true">
-      <defs><linearGradient id="rf" gradientUnits="userSpaceOnUse" x1="0" y1="-200" x2="0" y2="200"><stop offset="0" stop-color="#fff"/><stop offset=".56" stop-color="#fff"/><stop offset=".68" stop-color="#000"/></linearGradient><mask id="ringfade" maskUnits="userSpaceOnUse" x="-200" y="-200" width="400" height="400"><rect x="-200" y="-200" width="400" height="400" fill="url(#rf)"/></mask><linearGradient id="ring" gradientUnits="userSpaceOnUse" x1="-40" y1="-50" x2="40" y2="50"><stop offset="0" stop-color="#e4ecff"/><stop offset=".45" stop-color="#6fa2ff"/><stop offset="1" stop-color="#2f6bff"/></linearGradient></defs>
+      <defs><linearGradient id="rf" gradientUnits="userSpaceOnUse" x1="0" y1="-200" x2="0" y2="200"><stop offset="0" stop-color="#fff"/><stop offset=".56" stop-color="#fff"/><stop offset=".68" stop-color="#000"/></linearGradient><mask id="ringfade" maskUnits="userSpaceOnUse" x="-200" y="-200" width="400" height="400"><rect x="-200" y="-200" width="400" height="400" fill="url(#rf)"/></mask><linearGradient id="ring" gradientUnits="userSpaceOnUse" x1="-40" y1="-50" x2="40" y2="50"><stop offset="0" stop-color="#e4ecff"/><stop offset=".45" stop-color="#4f95ff"/><stop offset="1" stop-color="#1e78ff"/></linearGradient></defs>
       <g mask="url(#ringfade)"><circle class="far" r="182" stroke-width="1.6" style="--i:17;--o:.35"/>
       <circle class="far" r="150" stroke-width="1.6" style="--i:16;--o:.45"/>
       <circle class="far" r="124" stroke-width="1.6" style="--i:15;--o:.55"/>
@@ -121,11 +121,11 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 <style>
 /* ================= IVORY REVEAL ================= */
 .details{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:90px 32px 20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
-.details h3{margin:0 0 14px;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:22px;letter-spacing:.2em;text-transform:uppercase;color:#2457d6;border-top:3px solid var(--navy);padding-top:14px}
+.details h3{margin:0 0 14px;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:22px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);border-top:3px solid var(--navy);padding-top:14px}
 .details ul{list-style:none;margin:0;padding:0}
-.details li{display:flex;align-items:baseline;gap:14px;padding:8px 0;border-bottom:1px solid rgba(10,26,74,.12);font-size:18px;color:#33456f}
+.details li{display:flex;align-items:baseline;gap:14px;padding:8px 0;border-bottom:1px solid rgba(5,15,44,.12);font-size:18px;color:#2b3a5e}
 .details li b{font-family:"Barlow Condensed",sans-serif;font-weight:900;font-size:32px;line-height:1;color:var(--navy);min-width:3.4em}
-.details p{margin:0;font-size:18px;color:#33456f}
+.details p{margin:0;font-size:18px;color:#2b3a5e}
 .details p.big{font-family:"Barlow Condensed",sans-serif;font-weight:900;font-size:40px;line-height:1;color:var(--navy);margin-bottom:6px}
 .details p.sec{margin-top:14px;font-weight:600;color:var(--navy)}
 .details .btn{display:inline-block;margin-top:18px;padding:12px 22px;background:var(--navy);color:#fff;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:14px}
@@ -134,23 +134,23 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 .paper{position:relative;overflow:hidden;background:var(--ice);color:var(--navy)}
 .paper .arc{position:absolute;pointer-events:none;width:min(60vw,820px);height:min(60vw,820px);right:calc(min(60vw,820px) * -.82);top:calc(min(60vw,820px) * -.2)}
 .dedic{min-height:44vh;display:flex;align-items:center;justify-content:center;padding:80px 24px;text-align:center;position:relative;z-index:1}
-.dedic p{margin:0;max-width:760px;font-size:clamp(20px,2vw,27px);line-height:1.45;font-weight:500;color:#33456f}
+.dedic p{margin:0;max-width:760px;font-size:clamp(20px,2vw,27px);line-height:1.45;font-weight:500;color:#2b3a5e}
 .dedic p b{color:var(--navy);font-weight:700}
-.dedic small{display:block;margin-bottom:14px;font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:#2457d6;font-weight:700}
+.dedic small{display:block;margin-bottom:14px;font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--accent);font-weight:700}
 .spread{max-width:1240px;margin:0 auto;padding:70px 32px 100px;position:relative;z-index:1}
 .spread .kick{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:clamp(20px,2vw,28px);letter-spacing:.24em;text-transform:uppercase;color:var(--navy);margin:0 0 40px;border-top:3px solid var(--navy);padding-top:16px}
 .feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:4vw;align-items:center}
 .feat img{display:block;width:100%;height:auto}
-.feat .lead{margin:0;font-size:18px;font-weight:600;color:#2457d6;letter-spacing:.02em}
+.feat .lead{margin:0;font-size:18px;font-weight:600;color:var(--accent);letter-spacing:.02em}
 .feat h2{margin:6px 0 0;font-family:"Barlow Condensed",sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(84px,11vw,176px);line-height:.82;letter-spacing:-.01em;color:var(--navy)}
-.feat p.d{margin:22px 0 0;font-size:19px;line-height:1.55;max-width:34ch;color:#33456f}
+.feat p.d{margin:22px 0 0;font-size:19px;line-height:1.55;max-width:34ch;color:#2b3a5e}
 .feat.b{margin-top:90px;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
 .feat.b .tx{order:1;text-align:right}
 .feat.b .tx p.d{margin-left:auto}
 .feat.b .pic{order:2}
-.feat .pic.photo{border-radius:999px 999px 10px 10px;overflow:hidden;box-shadow:0 30px 60px rgba(10,26,74,.25);max-width:460px;justify-self:center;width:100%}
+.feat .pic.photo{border-radius:999px 999px 10px 10px;overflow:hidden;box-shadow:0 30px 60px rgba(5,15,44,.25);max-width:460px;justify-self:center;width:100%}
 .feat .pic.photo img{aspect-ratio:920/1030;object-fit:cover}
-.feat .pic.arch{border-radius:999px 999px 12px 12px;overflow:hidden;box-shadow:0 30px 60px rgba(10,26,74,.28);max-width:440px;width:100%;justify-self:center;background:#06113a}
+.feat .pic.arch{border-radius:999px 999px 12px 12px;overflow:hidden;box-shadow:0 30px 60px rgba(5,15,44,.28);max-width:440px;width:100%;justify-self:center;background:#030a1f}
 .feat .pic.arch img{display:block;width:100%;height:auto}
 .details .soon{margin-top:18px;font-weight:600;font-size:17px;color:var(--navy)}
 .details .btn{text-decoration:none}
@@ -172,7 +172,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 }
 </style>
 <main class="paper">
-  <svg class="arc" viewBox="-50 -50 100 100" aria-hidden="true"><circle r="46" fill="none" stroke="#2f6bff" stroke-width="4"/><circle r="40" fill="none" stroke="#2f6bff" stroke-width="1.2" stroke-dasharray="0 1.9" stroke-linecap="round"/></svg>
+  <svg class="arc" viewBox="-50 -50 100 100" aria-hidden="true"><circle r="46" fill="none" stroke="#1e78ff" stroke-width="4"/><circle r="40" fill="none" stroke="#1e78ff" stroke-width="1.2" stroke-dasharray="0 1.9" stroke-linecap="round"/></svg>
   <section class="details">
     <div class="col">
       <h3>The evening</h3>
@@ -203,7 +203,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
   <section class="spread">
     <p class="kick">An evening of song and inspiration</p>
     <article class="feat a">
-      <div class="pic arch"><img src="img/fried_arch2.webp" alt="Avraham Fried, smiling" width="800" height="960" loading="lazy"></div>
+      <div class="pic arch"><img src="img/fried_arch3.webp" alt="Avraham Fried, smiling" width="800" height="960" loading="lazy"></div>
       <div class="tx">
         <p class="lead">In concert with Jewish superstar</p>
         <h2>Avraham<br>Fried</h2>
@@ -216,7 +216,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
         <h2>Yaniv<br>Hayun</h2>
         <p class="d">Heroic Israeli plumber from the Flydubai plane.</p>
       </div>
-      <div class="pic arch"><img src="img/yaniv_arch3.webp" alt="Yaniv Hayun" width="800" height="960" loading="lazy"></div>
+      <div class="pic arch"><img src="img/yaniv_arch4.webp" alt="Yaniv Hayun" width="800" height="960" loading="lazy"></div>
     </article>
     <div class="rule"></div>
   </section>
@@ -224,7 +224,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 
 <style>
 /* ================= CLOSING ================= */
-.close{background:radial-gradient(ellipse 60% 120% at 50% 0,#0b2170,var(--ink) 70%);text-align:center;padding:54px 20px 60px}
+.close{background:radial-gradient(ellipse 60% 120% at 50% 0,#0a2a78,var(--ink) 70%);text-align:center;padding:54px 20px 60px}
 .close .t{font-family:"Barlow Condensed",sans-serif;font-weight:900;font-size:40px;letter-spacing:.06em;line-height:1}
 .close .t span{color:var(--red)}
 .close .d{margin:12px 0 0;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:24px;letter-spacing:.06em;text-transform:uppercase}
