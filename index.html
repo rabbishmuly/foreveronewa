@@ -31,16 +31,16 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 
 <style>
 /* ================= POSTER ================= */
-.poster{position:relative;overflow:hidden;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;padding:3.2vw 0 2.4vw;
+.poster{position:relative;overflow:hidden;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:3.2vw 0 2.4vw;
  background:radial-gradient(ellipse 42% 36% at 50% 70%,rgba(47,107,255,.40),transparent 72%),radial-gradient(ellipse 90% 80% at 50% 30%,#0b2170 0%,#061545 45%,var(--ink) 100%)}
 .bh{position:absolute;top:14px;right:18px;font-size:15px;color:var(--paper);opacity:.85;z-index:6}
 .kicker{position:relative;z-index:3;margin:0 0 .5vw;font-size:clamp(15px,1.5vw,22px);font-weight:500;letter-spacing:.08em;color:var(--mute)}
-.presents{position:relative;z-index:3;margin:0;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:clamp(14px,1.35vw,20px);letter-spacing:.22em;text-transform:uppercase;color:var(--paper)}
+.presents{position:relative;z-index:3;margin:0;width:100%;text-align:center;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:clamp(15px,1.7vw,26px);letter-spacing:.2em;text-transform:uppercase;color:var(--paper)}
 .one .ne{display:flex;align-items:flex-end;gap:.03em;position:relative}
 .one .fv{position:absolute;left:0;right:0;bottom:calc(100% + .045em);display:flex;justify-content:space-between;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:.17em;line-height:1;color:var(--paper);-webkit-text-fill-color:var(--paper)}
 .one .fv i{font-style:normal}
 .forever{position:relative;z-index:3;margin:0;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:clamp(26px,3.4vw,54px);letter-spacing:.32em;line-height:1;padding-left:.32em;color:var(--paper)}
-.one{--fs:min(51vw,63vh);position:relative;z-index:1;margin:calc(var(--fs) * .17) 0 0;display:flex;align-items:flex-end;gap:.012em;font-family:"Barlow Condensed",sans-serif;font-weight:900;font-size:var(--fs);line-height:.74;color:var(--paper);letter-spacing:-.01em}
+.one{position:relative;z-index:1;margin:0;display:flex;align-items:flex-end;gap:.012em;font-family:"Barlow Condensed",sans-serif;font-weight:900;font-size:1em;line-height:.74;color:var(--paper);letter-spacing:-.01em}
 .one .l{display:block;position:relative;z-index:2;background:linear-gradient(180deg,#ffffff 38%,#c4d0ec);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 0 30px rgba(70,130,255,.35))}
 .one svg{display:block;width:.735em;height:.735em;overflow:visible;margin-bottom:.012em;position:relative;z-index:1}
 .one circle{fill:none;stroke:url(#ring);transform-box:view-box;transform-origin:0 0;animation:ripple 3.2s cubic-bezier(.2,.7,.2,1) calc(.35s + var(--i) * 70ms) infinite both}
@@ -49,14 +49,15 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 @keyframes ripple-far{0%{transform:scale(1)}16%{transform:scale(1.03)}46%{transform:scale(1)}100%{transform:scale(1)}}
 
 /* the two voices and one microphone, standing in front of ONE */
-.duo{position:relative;z-index:4;width:min(80vw,150vh);margin-top:calc(min(80vw,150vh) * -.30)}
-.duo img{display:block;width:100%;height:auto}
-.duo .nm{position:absolute;top:100%;transform:translateX(-50%);text-align:center;white-space:nowrap;margin-top:.2vw}
-.duo .nm.a{left:23%}
-.duo .nm.b{left:79%}
-.duo .nm b{display:block;font-family:"Barlow Condensed",sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(26px,2.7vw,46px);line-height:.95;letter-spacing:.02em;color:var(--paper)}
-.duo .nm small{display:block;margin-top:4px;font-size:clamp(13px,1.05vw,16px);font-weight:500;color:var(--mute);letter-spacing:.02em}
-.when{position:relative;z-index:4;margin-top:auto;padding-top:clamp(60px,5.4vw,90px);text-align:center}
+.comp{--fs:min(46vw,42vh);position:relative;z-index:2;font-size:var(--fs);margin-top:calc(var(--fs) * .2);padding-bottom:calc(var(--fs) * .54 + 74px)}
+.comp .pf{position:absolute;z-index:3;width:calc(var(--fs) * 1.2);left:calc(var(--fs) * -.23);top:calc(var(--fs) * .24);height:auto}
+.comp .py{position:absolute;z-index:3;width:calc(var(--fs) * .64);left:calc(var(--fs) * 1.11);top:calc(var(--fs) * .755);height:auto}
+.comp .nm{position:absolute;z-index:4;top:calc(var(--fs) * 1.24);transform:translateX(-50%);text-align:center;white-space:nowrap;font-size:16px}
+.comp .nm.a{left:calc(var(--fs) * .37)}
+.comp .nm.b{left:calc(var(--fs) * 1.42)}
+.comp .nm b{display:block;font-family:"Barlow Condensed",sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(26px,2.5vw,42px);line-height:.95;letter-spacing:.02em;color:var(--paper)}
+.comp .nm small{display:block;margin-top:4px;font-size:clamp(13px,1.05vw,16px);font-weight:500;color:var(--mute);letter-spacing:.02em}
+.when{position:relative;z-index:4;margin-top:0;padding-top:clamp(24px,2.4vw,40px);text-align:center}
 .when .line{font-family:"Barlow Condensed",sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(24px,2.4vw,40px);letter-spacing:.06em;line-height:1.1;color:var(--paper)}
 .when .line i{font-style:normal;color:var(--red);padding:0 .4em}
 .when .st b{color:var(--red);font-weight:700;padding:0 .3em}
@@ -67,16 +68,14 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
  .poster{padding:40px 0 34px;min-height:100vh;min-height:100svh;justify-content:center}
  .when{margin-top:0}
  .forever{font-size:26px;letter-spacing:.3em}
- .one{--fs:47vw;margin-top:calc(47vw * .22)}
  .presents{font-size:12.5px;letter-spacing:.16em;margin-bottom:6px}
- .duo{width:124vw;margin-top:-2vw}
- .duo .nm{transform:none;margin-top:0}
- .duo .nm.a{left:16vw;text-align:left}
- .duo .nm.b{left:auto;right:16vw;text-align:right}
- .duo .nm b{font-size:clamp(22px,6.6vw,28px)}
- .duo .nm small{font-size:12.5px;white-space:normal;max-width:40vw;line-height:1.35}
- .duo .nm.b small{margin-left:auto}
- .when{padding-top:clamp(78px,22vw,96px)}
+ .comp{--fs:46vw;padding-bottom:calc(46vw * .54 + 92px)}
+ .comp .nm.a{left:-4vw;transform:none;text-align:left}
+ .comp .nm.b{left:auto;right:-4vw;transform:none;text-align:right}
+ .comp .nm b{font-size:clamp(21px,6.2vw,27px)}
+ .comp .nm small{font-size:12px;white-space:normal;width:42vw;line-height:1.35}
+ .comp .nm.b small{margin-left:auto}
+ .when{padding-top:22px}
  .when .line{font-size:clamp(22px,7vw,28px)}
  .when .line i{display:block;height:0;overflow:hidden;padding:0}
 }
@@ -84,7 +83,8 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 <header class="poster">
   <span class="bh">ב"ה</span>
   <p class="presents">The Chabad Centers of WA State present</p>
-  <h1 class="one" aria-label="Forever One">
+  <div class="comp">
+    <h1 class="one" aria-label="Forever One">
     <svg viewBox="-50 -50 100 100" aria-hidden="true">
       <defs><linearGradient id="rf" gradientUnits="userSpaceOnUse" x1="0" y1="-200" x2="0" y2="200"><stop offset="0" stop-color="#fff"/><stop offset=".56" stop-color="#fff"/><stop offset=".68" stop-color="#000"/></linearGradient><mask id="ringfade" maskUnits="userSpaceOnUse" x="-200" y="-200" width="400" height="400"><rect x="-200" y="-200" width="400" height="400" fill="url(#rf)"/></mask><linearGradient id="ring" gradientUnits="userSpaceOnUse" x1="-40" y1="-50" x2="40" y2="50"><stop offset="0" stop-color="#e4ecff"/><stop offset=".45" stop-color="#6fa2ff"/><stop offset="1" stop-color="#2f6bff"/></linearGradient></defs>
       <g mask="url(#ringfade)"><circle class="far" r="182" stroke-width="1.6" style="--i:17;--o:.35"/>
@@ -107,9 +107,9 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
       <circle r="20.1" stroke-width="1.7" style="--i:1"/>
       <circle r="17.8" stroke-width="1.6" style="--i:0"/>
     </svg><span class="ne"><span class="fv" aria-hidden="true"><i>F</i><i>O</i><i>R</i><i>E</i><i>V</i><i>E</i><i>R</i></span><span class="l">N</span><span class="l">E</span></span>
-  </h1>
-  <div class="duo">
-    <img src="img/duo4.webp" alt="Avraham Fried and Yaniv Hayun facing each other across a vintage microphone" width="1640" height="624">
+    </h1>
+    <img class="pf" src="img/p_fried.webp" alt="Avraham Fried singing at a vintage microphone" width="809" height="559">
+    <img class="py" src="img/p_yaniv.webp" alt="Yaniv Hayun" width="650" height="536">
     <div class="nm a"><b>Avraham Fried</b><small>Jewish music superstar, live in concert</small></div>
     <div class="nm b"><b>Yaniv Hayun</b><small>Heroic Israeli plumber from the Flydubai plane</small></div>
   </div>
@@ -216,7 +216,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
         <h2>Yaniv<br>Hayun</h2>
         <p class="d">Heroic Israeli plumber from the Flydubai plane.</p>
       </div>
-      <div class="pic arch"><img src="img/yaniv_arch2.webp" alt="Yaniv Hayun" width="800" height="960" loading="lazy"></div>
+      <div class="pic arch"><img src="img/yaniv_arch3.webp" alt="Yaniv Hayun" width="800" height="960" loading="lazy"></div>
     </article>
     <div class="rule"></div>
   </section>
