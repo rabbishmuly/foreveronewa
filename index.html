@@ -35,7 +35,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
  background:radial-gradient(ellipse 42% 36% at 50% 70%,rgba(47,107,255,.40),transparent 72%),radial-gradient(ellipse 90% 80% at 50% 30%,#0b2170 0%,#061545 45%,var(--ink) 100%)}
 .bh{position:absolute;top:14px;right:18px;font-size:15px;color:var(--paper);opacity:.85;z-index:6}
 .forever{position:relative;z-index:3;margin:0;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:clamp(26px,3.4vw,54px);letter-spacing:.32em;line-height:1;padding-left:.32em;color:var(--paper)}
-.one{--fs:min(51vw,76vh);position:relative;z-index:1;margin:.9vw 0 0;display:flex;align-items:flex-end;gap:.035em;font-family:"Barlow Condensed",sans-serif;font-weight:900;font-size:var(--fs);line-height:.74;color:var(--paper);letter-spacing:-.01em}
+.one{--fs:min(49vw,64vh);position:relative;z-index:1;margin:.9vw 0 0;display:flex;align-items:flex-end;gap:.035em;font-family:"Barlow Condensed",sans-serif;font-weight:900;font-size:var(--fs);line-height:.74;color:var(--paper);letter-spacing:-.01em}
 .one .l{display:block;position:relative;z-index:2;background:linear-gradient(180deg,#ffffff 38%,#c4d0ec);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 0 30px rgba(70,130,255,.35))}
 .one svg{display:block;width:.735em;height:.735em;overflow:visible;margin-bottom:.012em;position:relative;z-index:1}
 .one circle{fill:none;stroke:url(#ring);transform-box:view-box;transform-origin:0 0;animation:ripple 1.5s cubic-bezier(.2,.7,.2,1) calc(.35s + var(--i) * 70ms) 1 both}
@@ -44,14 +44,14 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 @keyframes ripple-far{0%{transform:scale(1)}35%{transform:scale(1.03)}100%{transform:scale(1)}}
 
 /* the two voices and one microphone, standing in front of ONE */
-.duo{position:relative;z-index:4;width:min(80vw,150vh);margin-top:calc(min(80vw,150vh) * -.30)}
+.duo{position:relative;z-index:4;width:min(66vw,100vh);margin-top:calc(min(66vw,100vh) * -.30);margin-left:5vw}
 .duo img{display:block;width:100%;height:auto}
 .duo .nm{position:absolute;top:100%;transform:translateX(-50%);text-align:center;white-space:nowrap;margin-top:.2vw}
-.duo .nm.a{left:23%}
-.duo .nm.b{left:79%}
+.duo .nm.a{left:28.6%}
+.duo .nm.b{left:76%}
 .duo .nm b{display:block;font-family:"Barlow Condensed",sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(26px,2.7vw,46px);line-height:.95;letter-spacing:.02em;color:var(--paper)}
 .duo .nm small{display:block;margin-top:4px;font-size:clamp(13px,1.05vw,16px);font-weight:500;color:var(--mute);letter-spacing:.02em}
-.when{position:relative;z-index:4;margin-top:auto;padding-top:clamp(70px,6.4vw,104px);text-align:center}
+.when{position:relative;z-index:4;margin-top:auto;padding-top:clamp(64px,5.6vw,92px);text-align:center}
 .when .line{font-family:"Barlow Condensed",sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(24px,2.4vw,40px);letter-spacing:.06em;line-height:1.1;color:var(--paper)}
 .when .line i{font-style:normal;color:var(--red);padding:0 .35em}
 .when .st{margin:6px 0 0;font-size:clamp(14px,1.1vw,17px);font-weight:500;color:var(--mute);letter-spacing:.04em}
@@ -61,7 +61,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
  .when{margin-top:0}
  .forever{font-size:26px;letter-spacing:.3em}
  .one{--fs:47vw;margin-top:10px}
- .duo{width:124vw;margin-top:-2vw}
+ .duo{width:118vw;margin-top:-3vw;margin-left:0}
  .duo .nm{transform:none;margin-top:0}
  .duo .nm.a{left:16vw;text-align:left}
  .duo .nm.b{left:auto;right:16vw;text-align:right}
@@ -101,9 +101,9 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
     </svg><span class="l">N</span><span class="l">E</span>
   </h1>
   <div class="duo">
-    <img src="img/duo.webp" alt="Avraham Fried and Yaniv Hayun facing each other across a vintage microphone" width="1640" height="578">
-    <div class="nm a"><b>Avraham Fried</b><small>Through song with Jewish superstar</small></div>
-    <div class="nm b"><b>Yaniv Hayun</b><small>Heroic Israeli plumber from the flydubai plane</small></div>
+    <img src="img/duo2.webp" alt="Yaniv Hayun and Avraham Fried facing each other across a vintage microphone" width="2150" height="1064">
+    <div class="nm a"><b>Yaniv Hayun</b><small>Heroic Israeli plumber from the flydubai plane</small></div>
+    <div class="nm b"><b>Avraham Fried</b><small>Through song with Jewish superstar</small></div>
   </div>
   <div class="when">
     <div class="line">Sunday, January 17, 2027<i>/</i>The Westin Seattle</div>
@@ -152,7 +152,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
   <section class="spread">
     <p class="kick">An evening of song and inspiration</p>
     <article class="feat a">
-      <div class="pic"><img src="img/fried_close.webp" alt="Avraham Fried, smiling" width="470" height="500" loading="lazy"></div>
+      <div class="pic"><img src="img/fried_close2.webp" alt="Avraham Fried, smiling" width="740" height="790" loading="lazy"></div>
       <div class="tx">
         <p class="lead">Through song with Jewish superstar</p>
         <h2>Avraham<br>Fried</h2>
