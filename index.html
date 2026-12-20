@@ -36,11 +36,11 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 .bh{position:absolute;top:14px;right:18px;font-size:15px;color:var(--paper);opacity:.85;z-index:6}
 .kicker{position:relative;z-index:3;margin:0 0 .5vw;font-size:clamp(15px,1.5vw,22px);font-weight:500;letter-spacing:.08em;color:var(--mute)}
 .presents{position:relative;z-index:3;margin:0;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:clamp(14px,1.35vw,20px);letter-spacing:.22em;text-transform:uppercase;color:var(--paper)}
-.one .ne{display:flex;align-items:flex-end;gap:.035em;position:relative}
+.one .ne{display:flex;align-items:flex-end;gap:.03em;position:relative}
 .one .fv{position:absolute;left:0;right:0;bottom:calc(100% + .045em);display:flex;justify-content:space-between;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:.17em;line-height:1;color:var(--paper);-webkit-text-fill-color:var(--paper)}
 .one .fv i{font-style:normal}
 .forever{position:relative;z-index:3;margin:0;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:clamp(26px,3.4vw,54px);letter-spacing:.32em;line-height:1;padding-left:.32em;color:var(--paper)}
-.one{--fs:min(51vw,63vh);position:relative;z-index:1;margin:calc(var(--fs) * .17) 0 0;display:flex;align-items:flex-end;gap:.035em;font-family:"Barlow Condensed",sans-serif;font-weight:900;font-size:var(--fs);line-height:.74;color:var(--paper);letter-spacing:-.01em}
+.one{--fs:min(51vw,63vh);position:relative;z-index:1;margin:calc(var(--fs) * .17) 0 0;display:flex;align-items:flex-end;gap:.012em;font-family:"Barlow Condensed",sans-serif;font-weight:900;font-size:var(--fs);line-height:.74;color:var(--paper);letter-spacing:-.01em}
 .one .l{display:block;position:relative;z-index:2;background:linear-gradient(180deg,#ffffff 38%,#c4d0ec);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 0 30px rgba(70,130,255,.35))}
 .one svg{display:block;width:.735em;height:.735em;overflow:visible;margin-bottom:.012em;position:relative;z-index:1}
 .one circle{fill:none;stroke:url(#ring);transform-box:view-box;transform-origin:0 0;animation:ripple 3.2s cubic-bezier(.2,.7,.2,1) calc(.35s + var(--i) * 70ms) infinite both}
@@ -58,7 +58,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 .duo .nm small{display:block;margin-top:4px;font-size:clamp(13px,1.05vw,16px);font-weight:500;color:var(--mute);letter-spacing:.02em}
 .when{position:relative;z-index:4;margin-top:auto;padding-top:clamp(60px,5.4vw,90px);text-align:center}
 .when .line{font-family:"Barlow Condensed",sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(24px,2.4vw,40px);letter-spacing:.06em;line-height:1.1;color:var(--paper)}
-.when .line i{font-style:normal;color:var(--red);padding:0 .35em}
+.when .line i{font-style:normal;color:var(--red);padding:0 .4em}
 .when .st b{color:var(--red);font-weight:700;padding:0 .3em}
 .when .st.t{margin-top:2px;color:var(--paper);font-weight:600}
 .when .st{margin:6px 0 0;font-size:clamp(14px,1.1vw,17px);font-weight:500;color:var(--mute);letter-spacing:.04em}
@@ -86,14 +86,14 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
   <p class="presents">The Chabad Centers of WA State present</p>
   <h1 class="one" aria-label="Forever One">
     <svg viewBox="-50 -50 100 100" aria-hidden="true">
-      <defs><linearGradient id="ring" gradientUnits="userSpaceOnUse" x1="-40" y1="-50" x2="40" y2="50"><stop offset="0" stop-color="#e4ecff"/><stop offset=".45" stop-color="#6fa2ff"/><stop offset="1" stop-color="#2f6bff"/></linearGradient></defs>
-      <circle class="far" r="182" stroke-width="1.6" style="--i:17;--o:.35"/>
+      <defs><linearGradient id="rf" gradientUnits="userSpaceOnUse" x1="0" y1="-200" x2="0" y2="200"><stop offset="0" stop-color="#fff"/><stop offset=".56" stop-color="#fff"/><stop offset=".68" stop-color="#000"/></linearGradient><mask id="ringfade" maskUnits="userSpaceOnUse" x="-200" y="-200" width="400" height="400"><rect x="-200" y="-200" width="400" height="400" fill="url(#rf)"/></mask><linearGradient id="ring" gradientUnits="userSpaceOnUse" x1="-40" y1="-50" x2="40" y2="50"><stop offset="0" stop-color="#e4ecff"/><stop offset=".45" stop-color="#6fa2ff"/><stop offset="1" stop-color="#2f6bff"/></linearGradient></defs>
+      <g mask="url(#ringfade)"><circle class="far" r="182" stroke-width="1.6" style="--i:17;--o:.35"/>
       <circle class="far" r="150" stroke-width="1.6" style="--i:16;--o:.45"/>
       <circle class="far" r="124" stroke-width="1.6" style="--i:15;--o:.55"/>
       <circle class="far" r="102" stroke-width="1.7" style="--i:14;--o:.65"/>
       <circle class="far" r="84" stroke-width="1.8" style="--i:13;--o:.75"/>
       <circle class="far" r="69" stroke-width="1.9" style="--i:12;--o:.85"/>
-      <circle class="far" r="58" stroke-width="2" style="--i:12;--o:1"/>
+      <circle class="far" r="58" stroke-width="2" style="--i:12;--o:1"/></g>
       <circle r="48.6" stroke-width="2.8" style="--i:11"/>
       <circle r="45.3" stroke-width="2.6" style="--i:10"/>
       <circle r="42.1" stroke-width="2.5" style="--i:9"/>
@@ -109,14 +109,12 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
     </svg><span class="ne"><span class="fv" aria-hidden="true"><i>F</i><i>O</i><i>R</i><i>E</i><i>V</i><i>E</i><i>R</i></span><span class="l">N</span><span class="l">E</span></span>
   </h1>
   <div class="duo">
-    <img src="img/duo.webp" alt="Avraham Fried and Yaniv Hayun facing each other across a vintage microphone" width="1640" height="578">
-    <div class="nm a"><b>Avraham Fried</b><small>In concert with Jewish superstar</small></div>
+    <img src="img/duo3.webp" alt="Avraham Fried and Yaniv Hayun facing each other across a vintage microphone" width="1640" height="624">
+    <div class="nm a"><b>Avraham Fried</b><small>Jewish music superstar, live in concert</small></div>
     <div class="nm b"><b>Yaniv Hayun</b><small>Heroic Israeli plumber from the Flydubai plane</small></div>
   </div>
   <div class="when">
-    <div class="line">Sunday, January 17<i>/</i>The Westin Seattle</div>
-    <p class="st">Doors open 6:30 PM <b>·</b> Program begins 7 PM</p>
-    <p class="st t">Tickets $36 <b>·</b> $25 early bird by Dec 30 <b>·</b> VIP $500</p>
+    <div class="line">Sunday, January 17, 2027<i>·</i>The Westin Seattle</div>
   </div>
 </header>
 
@@ -152,6 +150,10 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 .feat.b .pic{order:2}
 .feat .pic.photo{border-radius:999px 999px 10px 10px;overflow:hidden;box-shadow:0 30px 60px rgba(10,26,74,.25);max-width:460px;justify-self:center;width:100%}
 .feat .pic.photo img{aspect-ratio:920/1030;object-fit:cover}
+.feat .pic.arch{border-radius:999px 999px 12px 12px;overflow:hidden;box-shadow:0 30px 60px rgba(10,26,74,.28);max-width:440px;width:100%;justify-self:center;background:#06113a}
+.feat .pic.arch img{display:block;width:100%;height:auto}
+.details .soon{margin-top:18px;font-weight:600;font-size:17px;color:var(--navy)}
+.details .btn{text-decoration:none}
 .rule{height:3px;background:var(--navy);margin:70px 0 0}
 @media(max-width:820px){
  .dedic{min-height:0;padding:64px 24px 54px}
@@ -183,23 +185,25 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
     <div class="col">
       <h3>Tickets</h3>
       <ul>
-        <li><b>$36</b>Per ticket</li>
         <li><b>$25</b>Early bird, by December 30</li>
+        <li><b>$36</b>Standard</li>
         <li><b>$500</b>VIP</li>
       </ul>
-      <span class="btn">Tickets on sale soon</span>
+      <!-- When registration opens: replace the next line with
+           <a class="btn" href="TICKET-LINK">Get tickets</a> -->
+      <p class="soon">Tickets on sale soon</p>
     </div>
     <div class="col">
       <h3>Where</h3>
       <p class="big">The Westin Seattle</p>
-      <p>Sunday, January 17</p>
+      <p>Sunday, January 17, 2027</p>
       <p class="sec">Security will be present</p>
     </div>
   </section>
   <section class="spread">
     <p class="kick">An evening of song and inspiration</p>
     <article class="feat a">
-      <div class="pic photo"><img src="img/fried_photo.webp" alt="Avraham Fried, smiling" width="920" height="1030" loading="lazy"></div>
+      <div class="pic arch"><img src="img/fried_arch.webp" alt="Avraham Fried, smiling" width="800" height="960" loading="lazy"></div>
       <div class="tx">
         <p class="lead">In concert with Jewish superstar</p>
         <h2>Avraham<br>Fried</h2>
@@ -212,7 +216,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
         <h2>Yaniv<br>Hayun</h2>
         <p class="d">Heroic Israeli plumber from the Flydubai plane.</p>
       </div>
-      <div class="pic"><img src="img/hayun_port.webp" alt="Yaniv Hayun" width="540" height="578" loading="lazy"></div>
+      <div class="pic arch"><img src="img/yaniv_arch.webp" alt="Yaniv Hayun" width="800" height="960" loading="lazy"></div>
     </article>
     <div class="rule"></div>
   </section>
@@ -231,11 +235,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 </style>
 <footer class="close">
   <div class="t">FOREVER <span>ONE</span></div>
-  <p class="d">Sunday, January 17 <span>The Westin Seattle</span></p>
-  <p class="s">6 PM VIP reception · 6:30 PM doors open · 7 PM program begins</p>
-  <p class="s">Tickets $36 · $25 early bird by December 30 · VIP $500</p>
-  <p class="s">Security will be present</p>
-  <p class="u">ForeverOneWA.com</p>
+  <p class="d">Sunday, January 17, 2027 <span>The Westin Seattle</span></p>
 </footer>
 
 </body>
