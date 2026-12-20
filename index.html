@@ -4,215 +4,227 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Forever One | Avraham Fried and Yaniv Hayun | Seattle, January 17, 2027</title>
-<meta name="description" content="Forever One: Avraham Fried in song and Yaniv Hayun, the heroic Israeli plumber from the flydubai plane. Sunday, January 17 at The Westin Seattle. Tickets $36, VIP $500.">
+<meta name="description" content="The Chabad Centers of WA State present Forever One: an evening of song, Jewish pride, courage and unity with Avraham Fried and Yaniv Hayun. Sunday, January 17, 2027 at the Westin Seattle.">
 <meta property="og:title" content="Forever One | Seattle, January 17, 2027">
-<meta property="og:image" content="https://foreveronewa.com/share-v6.jpg">
+<meta property="og:image" content="https://foreveronewa.com/share-v7.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://foreveronewa.com/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://foreveronewa.com/share-v6.jpg">
-<meta property="og:description" content="Avraham Fried and Yaniv Hayun. Sunday, January 17, 2027, The Westin Seattle. Tickets coming soon.">
+<meta name="twitter:image" content="https://foreveronewa.com/share-v7.jpg">
+<meta property="og:description" content="Avraham Fried and Yaniv Hayun. Sunday, January 17, 2027, Westin Seattle. Tickets on sale soon.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#020714;--red:#1e78ff;--paper:#ffffff;--ice:#e9eef8;--navy:#050f2c;--mute:#b4c3e6;--accent:#1e6ff0}
+:root{--night:#02060f;--deep:#040b1d;--blue:#1e78ff;--sky:#8fc0ff;--ice:#cfe0ff;--soft:#c9d7f2;--line:rgba(143,192,255,.18)}
 *{box-sizing:border-box}
-html{background:var(--ink)}
-body{margin:0;background:var(--ink);color:var(--paper);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:hidden}
-/* paper grain over everything */
-body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.13;mix-blend-mode:overlay;
- background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+html{background:var(--night)}
+body{margin:0;background:var(--night);color:#fff;font:16px/1.55 Montserrat,system-ui,sans-serif;overflow-x:hidden}
+.nw{white-space:nowrap}
+@keyframes sweepL{from{transform:rotate(14deg)}to{transform:rotate(4deg)}}
+@keyframes sweepR{from{transform:rotate(-6deg)}to{transform:rotate(-16deg)}}
+@keyframes rise{from{transform:translateY(40px);opacity:0}}
+@keyframes slideIn{from{transform:translateX(60px);opacity:0}}
+@keyframes glint{0%,55%{background-position:160% 0}85%,100%{background-position:-60% 0}}
+@keyframes beat{0%,100%{transform:scale(.9);opacity:.55}20%{transform:scale(1.12);opacity:.95}}
+@keyframes drift{from{transform:translateY(0)}to{transform:translateY(-110vh)}}
+@keyframes draw{from{transform:scaleX(0)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-/* ================= POSTER ================= */
-.poster{position:relative;overflow:hidden;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:3.2vw 0 2.4vw;
- background:radial-gradient(ellipse 38% 30% at 30% 56%,rgba(30,120,255,.42),transparent 72%),radial-gradient(ellipse 30% 45% at 92% 18%,rgba(40,150,255,.30),transparent 70%),radial-gradient(ellipse 30% 40% at 6% 30%,rgba(30,110,255,.22),transparent 70%),linear-gradient(180deg,#030a1f 0%,#020714 100%)}
-.bh{position:absolute;top:14px;right:18px;font-size:15px;color:var(--paper);opacity:.85;z-index:6}
-.kicker{position:relative;z-index:3;margin:0 0 .5vw;font-size:clamp(15px,1.5vw,22px);font-weight:500;letter-spacing:.08em;color:var(--mute)}
-.presents{position:relative;z-index:3;margin:0;width:100%;text-align:center;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:clamp(15px,1.7vw,26px);letter-spacing:.2em;text-transform:uppercase;color:var(--paper)}
-.one .ne{display:flex;align-items:flex-end;gap:.03em;position:relative}
-.one .fv{position:absolute;left:0;right:0;bottom:calc(100% + .045em);display:flex;justify-content:space-between;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:.17em;line-height:1;color:var(--paper);-webkit-text-fill-color:var(--paper)}
-.one .fv i{font-style:normal}
-.forever{position:relative;z-index:3;margin:0;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:clamp(26px,3.4vw,54px);letter-spacing:.32em;line-height:1;padding-left:.32em;color:var(--paper)}
-.one{position:relative;z-index:1;margin:0;display:flex;align-items:flex-end;gap:.012em;font-family:"Barlow Condensed",sans-serif;font-weight:900;font-size:1em;line-height:.74;color:var(--paper);letter-spacing:-.01em}
-.one .l{display:block;position:relative;z-index:2;background:linear-gradient(180deg,#ffffff 38%,#c4d0ec);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 0 30px rgba(70,130,255,.35))}
-.one svg{display:block;width:.735em;height:.735em;overflow:visible;margin-bottom:.012em;position:relative;z-index:1}
-.one circle{fill:none;stroke:url(#ring);transform-box:view-box;transform-origin:0 0;animation:ripple 3.2s cubic-bezier(.2,.7,.2,1) calc(.35s + var(--i) * 70ms) infinite both}
-.one circle.far{stroke:#3f8cff;stroke-linecap:round;stroke-dasharray:0 2.4;opacity:var(--o);animation-name:ripple-far}
-@keyframes ripple{0%{transform:scale(1);opacity:1}16%{transform:scale(1.045);opacity:.55}46%{transform:scale(1);opacity:1}100%{transform:scale(1);opacity:1}}
-@keyframes ripple-far{0%{transform:scale(1)}16%{transform:scale(1.03)}46%{transform:scale(1)}100%{transform:scale(1)}}
-
-/* the two voices and one microphone, standing in front of ONE */
-.comp{--fs:min(46vw,41vh);position:relative;z-index:2;font-size:var(--fs);margin-top:calc(var(--fs) * .36);padding-bottom:calc(var(--fs) * .57 + 74px)}
-.comp .pres{position:absolute;left:0;width:100%;top:-.335em;height:auto;overflow:visible;z-index:3}
-.comp .pres text{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:43px;fill:var(--paper)}
-.comp .pf{position:absolute;z-index:3;width:calc(var(--fs) * 1.34);left:calc(var(--fs) * -.13);top:calc(var(--fs) * .2);height:auto}
-.comp .py{position:absolute;z-index:3;width:calc(var(--fs) * .62);left:calc(var(--fs) * 1.17);top:calc(var(--fs) * .79);height:auto}
-.comp .nm{position:absolute;z-index:4;top:calc(var(--fs) * 1.27);transform:translateX(-50%);text-align:center;white-space:nowrap;font-size:16px}
-.comp .nm.a{left:calc(var(--fs) * .37)}
-.comp .nm.b{left:calc(var(--fs) * 1.47)}
-.comp .nm b{display:block;font-family:"Barlow Condensed",sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(26px,2.5vw,42px);line-height:.95;letter-spacing:.02em;color:var(--paper)}
-.comp .nm small{display:block;margin-top:4px;font-size:clamp(13px,1.05vw,16px);font-weight:500;color:var(--mute);letter-spacing:.02em}
-.when{position:relative;z-index:4;margin-top:0;padding-top:clamp(24px,2.4vw,40px);text-align:center}
-.when .line{font-family:"Barlow Condensed",sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(24px,2.4vw,40px);letter-spacing:.06em;line-height:1.1;color:var(--paper)}
-.when .line i{font-style:normal;color:var(--red);padding:0 .4em}
-.when .st b{color:var(--red);font-weight:700;padding:0 .3em}
-.when .st.t{margin-top:2px;color:var(--paper);font-weight:600}
-.when .st{margin:6px 0 0;font-size:clamp(14px,1.1vw,17px);font-weight:500;color:var(--mute);letter-spacing:.04em}
-
-@media(max-width:820px){
- .poster{padding:40px 0 34px;min-height:100vh;min-height:100svh;justify-content:center}
- .when{margin-top:0}
- .forever{font-size:26px;letter-spacing:.3em}
- .presents{font-size:12.5px;letter-spacing:.16em;margin-bottom:6px}
- .comp{--fs:44vw;padding-bottom:calc(44vw * .57 + 92px)}
- .comp .nm.a{left:-4vw;transform:none;text-align:left}
- .comp .nm.b{left:auto;right:-4vw;transform:none;text-align:right}
- .comp .nm b{font-size:clamp(21px,6.2vw,27px)}
- .comp .nm small{font-size:12px;white-space:normal;width:42vw;line-height:1.35}
- .comp .nm.b small{margin-left:auto}
- .when{padding-top:22px}
- .when .line{font-size:clamp(22px,7vw,28px)}
- .when .line i{display:block;height:0;overflow:hidden;padding:0}
-}
+/* ================= OPENING STAGE ================= */
+.hero{position:relative;overflow:hidden;height:100vh;height:100svh;min-height:560px;
+ background:radial-gradient(ellipse 30% 42% at 52% 44%,rgba(30,120,255,.38),transparent 70%),radial-gradient(ellipse 40% 50% at 12% 58%,rgba(20,100,255,.30),transparent 70%),linear-gradient(180deg,var(--deep),var(--night))}
+.hero .folds{position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(0,0,0,.55) 0 30px,rgba(40,90,190,.10) 62px,rgba(0,0,0,.55) 104px);opacity:.9}
+.hero .beam{position:absolute;top:-22%;height:150%;transform-origin:50% 0;filter:blur(30px);clip-path:polygon(43% 0,57% 0,100% 100%,0 100%)}
+.hero .beam.l{left:-8%;width:44%;background:linear-gradient(180deg,rgba(90,160,255,.30),rgba(30,110,255,.10) 55%,transparent 85%);animation:sweepL 9s ease-in-out infinite alternate}
+.hero .beam.r{right:-4%;width:48%;background:linear-gradient(180deg,rgba(110,180,255,.38),rgba(30,120,255,.12) 50%,transparent 85%);animation:sweepR 11s ease-in-out infinite alternate}
+.hero .dust{position:absolute;inset:0;pointer-events:none}
+.hero .dust i{position:absolute;top:102%;border-radius:50%;background:rgba(170,210,255,.6);animation:drift linear infinite}
+.bh{position:absolute;right:20px;top:14px;margin:0;font-size:16px;opacity:.85;z-index:9}
+/* the stage keeps the exact composition at any size: 1440x900 units on wide screens, 390x844 on tall ones */
+.stage{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);--u:min(calc(100vw / 1440),calc(100vh / 900))}
+.stage.d{width:calc(1440 * var(--u));height:calc(900 * var(--u))}
+.stage.m{display:none;--u:min(calc(100vw / 390),calc(100svh / 844));width:calc(390 * var(--u));height:calc(844 * var(--u))}
+@media (max-aspect-ratio:1/1){.stage.d{display:none}.stage.m{display:block}}
+.stage>*{position:absolute;margin:0}
+.u{font-size:calc(var(--fs) * var(--u))}
+.glow{border-radius:50%;background:radial-gradient(circle,rgba(80,160,255,.55),rgba(30,120,255,.15) 45%,transparent 70%);animation:beat 2.4s ease-in-out infinite}
+.pf{animation:slideIn 1.2s cubic-bezier(.2,.7,.2,1) .2s both;height:auto}
+.title{z-index:3;display:inline-flex;flex-direction:column;animation:rise 1s ease .2s both}
+.title svg{display:block;width:0;min-width:100%;height:auto;overflow:visible}
+.pres2 text{font-family:Montserrat,sans-serif;font-weight:800;font-size:40px;fill:var(--ice)}
+.pres2{animation:rise 1s ease .1s both}
+.title .pres text{font-family:Montserrat,sans-serif;font-weight:800;font-size:40px;fill:var(--ice)}
+.title .fv text{font-family:Montserrat,sans-serif;font-weight:900;font-size:182px;fill:url(#fvg)}
+.title .one{display:block;font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;line-height:.8;letter-spacing:-.01em;
+ background:linear-gradient(100deg,#e8eef8 0 40%,#fff 48%,#9ec7ff 52%,#e8eef8 60%) 160% 0/260% 100%;-webkit-background-clip:text;background-clip:text;color:#eef3fb;-webkit-text-fill-color:transparent;
+ filter:drop-shadow(0 0 36px rgba(60,140,255,.45));animation:glint 6s ease-in-out 1.8s infinite}
+.tag{z-index:3;font-weight:800;letter-spacing:.04em;line-height:1.38;color:#e6efff;animation:rise 1s ease .7s both}
+.py{z-index:2;height:auto;animation:rise 1s ease .9s both}
+.nm{z-index:3;animation:rise 1s ease 1s both}
+.nm p{margin:0}
+.nm .first{font-weight:800;letter-spacing:.12em;color:var(--ice)}
+.nm .last{font-family:"Bebas Neue",Impact,sans-serif;line-height:.86;color:#fff;text-shadow:0 4px 30px rgba(0,0,0,.6)}
+.nm .cap{font-weight:700;letter-spacing:.05em;line-height:1.35;color:var(--soft)}
+.rule{z-index:3;height:calc(3 * var(--u));border-radius:2px;background:linear-gradient(90deg,#1e78ff,#6fb0ff 50%,#1e78ff);transform-origin:0 50%;animation:draw 1.4s cubic-bezier(.2,.7,.2,1) 1s both}
+.bar{z-index:3;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.bar p{margin:0;font-weight:700;letter-spacing:.18em}
 </style>
-<header class="poster">
-  <span class="bh">ב"ה</span>
-  <div class="comp">
-    <svg class="pres" viewBox="0 0 1000 50" role="img" aria-label="The Chabad Centers of WA State present"><text x="0" y="42" textLength="1000" lengthAdjust="spacing">THE CHABAD CENTERS OF WA STATE PRESENT</text></svg>
-    <h1 class="one" aria-label="Forever One">
-    <svg viewBox="-50 -50 100 100" aria-hidden="true">
-      <defs><linearGradient id="rf" gradientUnits="userSpaceOnUse" x1="0" y1="-200" x2="0" y2="200"><stop offset="0" stop-color="#fff"/><stop offset=".56" stop-color="#fff"/><stop offset=".68" stop-color="#000"/></linearGradient><mask id="ringfade" maskUnits="userSpaceOnUse" x="-200" y="-200" width="400" height="400"><rect x="-200" y="-200" width="400" height="400" fill="url(#rf)"/></mask><linearGradient id="ring" gradientUnits="userSpaceOnUse" x1="-40" y1="-50" x2="40" y2="50"><stop offset="0" stop-color="#e4ecff"/><stop offset=".45" stop-color="#4f95ff"/><stop offset="1" stop-color="#1e78ff"/></linearGradient></defs>
-      <g mask="url(#ringfade)"><circle class="far" r="182" stroke-width="1.6" style="--i:17;--o:.35"/>
-      <circle class="far" r="150" stroke-width="1.6" style="--i:16;--o:.45"/>
-      <circle class="far" r="124" stroke-width="1.6" style="--i:15;--o:.55"/>
-      <circle class="far" r="102" stroke-width="1.7" style="--i:14;--o:.65"/>
-      <circle class="far" r="84" stroke-width="1.8" style="--i:13;--o:.75"/>
-      <circle class="far" r="69" stroke-width="1.9" style="--i:12;--o:.85"/>
-      <circle class="far" r="58" stroke-width="2" style="--i:12;--o:1"/></g>
-      <circle r="48.6" stroke-width="2.8" style="--i:11"/>
-      <circle r="45.3" stroke-width="2.6" style="--i:10"/>
-      <circle r="42.1" stroke-width="2.5" style="--i:9"/>
-      <circle r="39.0" stroke-width="2.4" style="--i:8"/>
-      <circle r="36.0" stroke-width="2.3" style="--i:7"/>
-      <circle r="33.1" stroke-width="2.2" style="--i:6"/>
-      <circle r="30.3" stroke-width="2.1" style="--i:5"/>
-      <circle r="27.6" stroke-width="2.0" style="--i:4"/>
-      <circle r="25.0" stroke-width="1.9" style="--i:3"/>
-      <circle r="22.5" stroke-width="1.8" style="--i:2"/>
-      <circle r="20.1" stroke-width="1.7" style="--i:1"/>
-      <circle r="17.8" stroke-width="1.6" style="--i:0"/>
-    </svg><span class="ne"><span class="fv" aria-hidden="true"><i>F</i><i>O</i><i>R</i><i>E</i><i>V</i><i>E</i><i>R</i></span><span class="l">N</span><span class="l">E</span></span>
-    </h1>
-    <img class="pf" src="img/p_fried2.webp" alt="Avraham Fried singing at a vintage microphone" width="867" height="699">
-    <img class="py" src="img/p_yaniv.webp" alt="Yaniv Hayun" width="650" height="536">
-    <div class="nm a"><b>Avraham Fried</b><small>Jewish music superstar, <span class="nw">live in concert</span></small></div>
-    <div class="nm b"><b>Yaniv Hayun</b><small>Heroic Israeli plumber from <span class="nw">the Flydubai plane</span></small></div>
+<header class="hero">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="fvg" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#fff"/><stop offset="1" stop-color="#b8d4ff"/></linearGradient></defs></svg>
+  <div class="folds" aria-hidden="true"></div>
+  <div class="beam l" aria-hidden="true"></div>
+  <div class="beam r" aria-hidden="true"></div>
+  <div class="dust" aria-hidden="true">
+    <i style="left:12%;width:3px;height:3px;animation-duration:14s"></i><i style="left:22%;width:2px;height:2px;animation-duration:18s;animation-delay:2s"></i>
+    <i style="left:33%;width:4px;height:4px;opacity:.7;animation-duration:16s;animation-delay:5s"></i><i style="left:45%;width:2px;height:2px;animation-duration:20s;animation-delay:6s"></i>
+    <i style="left:60%;width:3px;height:3px;animation-duration:15s;animation-delay:1s"></i><i style="left:71%;width:2px;height:2px;animation-duration:19s;animation-delay:4s"></i>
+    <i style="left:84%;width:3px;height:3px;animation-duration:13s;animation-delay:7s"></i><i style="left:93%;width:4px;height:4px;opacity:.6;animation-duration:17s;animation-delay:3s"></i>
   </div>
-  <div class="when">
-    <div class="line">Sunday, January 17, 2027<i>·</i>The Westin Seattle</div>
+  <p class="bh">ב"ה</p>
+
+  <!-- wide screens -->
+  <div class="stage d">
+    <div class="glow" style="left:calc(650*var(--u));top:calc(200*var(--u));width:calc(300*var(--u));height:calc(300*var(--u))" aria-hidden="true"></div>
+    <img class="pf" src="img/stage_fried.webp" alt="Avraham Fried singing at a vintage microphone" width="1100" height="984" style="right:calc(-90*var(--u));top:calc(64*var(--u));width:calc(960*var(--u))">
+    <h1 class="title" style="left:calc(108*var(--u));top:calc(46*var(--u))" aria-label="The Chabad Centers of WA State present Forever One">
+      <svg class="pres" viewBox="0 0 1000 52" aria-hidden="true" style="margin-bottom:calc(16*var(--u))"><text x="0" y="44" textLength="1000" lengthAdjust="spacing">THE CHABAD CENTERS OF WA STATE PRESENT</text></svg>
+      <svg class="fv" viewBox="0 0 1000 132" aria-hidden="true"><text x="0" y="131" textLength="1000" lengthAdjust="spacingAndGlyphs">FOREVER</text></svg>
+      <span class="one u" style="--fs:430;margin-top:calc(26*var(--u))" aria-hidden="true">ONE</span>
+    </h1>
+    <p class="tag u" style="--fs:22;left:calc(112*var(--u));top:calc(572*var(--u))">AN EVENING OF SONG, JEWISH PRIDE,<br>COURAGE &amp; UNITY</p>
+    <img class="py" src="img/stage_yaniv.webp" alt="Yaniv Hayun" width="760" height="702" style="left:calc(384*var(--u));top:calc(616*var(--u));width:calc(230*var(--u))">
+    <div class="nm" style="left:calc(112*var(--u));top:calc(650*var(--u))">
+      <p class="first u" style="--fs:18">YANIV</p>
+      <p class="last u" style="--fs:76">HAYUN</p>
+      <p class="cap u" style="--fs:12.5;margin-top:calc(6*var(--u))">HEROIC ISRAELI PLUMBER<br>FROM THE FLYDUBAI PLANE</p>
+    </div>
+    <div class="nm" style="right:calc(70*var(--u));top:calc(610*var(--u));text-align:right;animation-delay:1.1s">
+      <p class="first u" style="--fs:22">AVRAHAM</p>
+      <p class="last u" style="--fs:128">FRIED</p>
+      <p class="cap u" style="--fs:14;margin-top:calc(6*var(--u))">JEWISH MUSIC SUPERSTAR · LIVE IN CONCERT</p>
+    </div>
+    <div class="rule" style="left:calc(112*var(--u));right:calc(70*var(--u));top:calc(826*var(--u))" aria-hidden="true"></div>
+    <div class="bar" style="left:calc(112*var(--u));right:calc(70*var(--u));top:calc(844*var(--u))">
+      <p class="u" style="--fs:22">SUNDAY, JANUARY 17, 2027</p>
+      <p class="u" style="--fs:14;font-weight:600;letter-spacing:.14em;color:#9fbcf0">TICKETS ON SALE SOON</p>
+      <p class="u" style="--fs:22;color:var(--sky)">WESTIN SEATTLE</p>
+    </div>
+  </div>
+
+  <!-- phones and tall screens -->
+  <div class="stage m">
+    <div class="glow" style="left:calc(100*var(--u));top:calc(300*var(--u));width:calc(170*var(--u));height:calc(170*var(--u))" aria-hidden="true"></div>
+    <img class="pf" src="img/stage_fried.webp" alt="Avraham Fried singing at a vintage microphone" width="1100" height="984" style="left:calc(60*var(--u));top:calc(250*var(--u));width:calc(410*var(--u))">
+    <svg class="pres2" viewBox="0 0 1000 52" aria-hidden="true" style="left:calc(22*var(--u));right:calc(22*var(--u));top:calc(46*var(--u));width:calc(346*var(--u));height:auto;overflow:visible;z-index:3"><text x="0" y="44" textLength="1000" lengthAdjust="spacing">THE CHABAD CENTERS OF WA STATE PRESENT</text></svg>
+    <h1 class="title" style="left:calc(22*var(--u));top:calc(76*var(--u))" aria-label="The Chabad Centers of WA State present Forever One">
+      <svg class="fv" viewBox="0 0 1000 132" aria-hidden="true"><text x="0" y="131" textLength="1000" lengthAdjust="spacingAndGlyphs">FOREVER</text></svg>
+      <span class="one u" style="--fs:196;margin-top:calc(10*var(--u))" aria-hidden="true">ONE</span>
+    </h1>
+    <p class="tag u" style="--fs:12;left:calc(262*var(--u));top:calc(150*var(--u))">AN EVENING<br>OF SONG,<br>JEWISH PRIDE,<br>COURAGE<br>&amp; UNITY</p>
+    <img class="py" src="img/stage_yaniv.webp" alt="Yaniv Hayun" width="760" height="702" style="left:calc(10*var(--u));top:calc(484*var(--u));width:calc(158*var(--u))">
+    <div class="nm" style="left:calc(22*var(--u));top:calc(640*var(--u))">
+      <p class="last u" style="--fs:34">YANIV HAYUN</p>
+      <p class="cap u" style="--fs:10.5;margin-top:calc(4*var(--u))">HEROIC ISRAELI PLUMBER<br>FROM THE FLYDUBAI PLANE</p>
+    </div>
+    <div class="nm" style="right:calc(22*var(--u));top:calc(640*var(--u));text-align:right;animation-delay:1.1s">
+      <p class="last u" style="--fs:34">AVRAHAM FRIED</p>
+      <p class="cap u" style="--fs:10.5;margin-top:calc(4*var(--u))">JEWISH MUSIC SUPERSTAR<br>LIVE IN CONCERT</p>
+    </div>
+    <div class="rule" style="left:calc(22*var(--u));right:calc(22*var(--u));top:calc(722*var(--u))" aria-hidden="true"></div>
+    <div style="left:calc(22*var(--u));right:calc(22*var(--u));top:calc(738*var(--u));text-align:center;z-index:3">
+      <p class="u" style="--fs:17;margin:0;font-weight:700;letter-spacing:.16em">SUNDAY, JANUARY 17, 2027</p>
+      <p class="u" style="--fs:17;margin:calc(6*var(--u)) 0 0;font-weight:700;letter-spacing:.16em;color:var(--sky)">WESTIN SEATTLE</p>
+      <p class="u" style="--fs:11.5;margin:calc(10*var(--u)) 0 0;font-weight:600;letter-spacing:.14em;color:#9fbcf0">TICKETS ON SALE SOON</p>
+    </div>
   </div>
 </header>
 
 <style>
-/* ================= IVORY REVEAL ================= */
-.details{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:90px 32px 20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
-.details h3{margin:0 0 14px;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:22px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);border-top:3px solid var(--navy);padding-top:14px}
+/* ================= DETAILS ================= */
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+.details{position:relative;padding:110px 0 70px;background:radial-gradient(ellipse 50% 60% at 50% 0,rgba(30,120,255,.16),transparent 70%),var(--night)}
+.details .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px}
+.details h3{margin:0 0 16px;padding-top:16px;border-top:3px solid var(--blue);font-weight:800;font-size:15px;letter-spacing:.24em;color:var(--sky)}
 .details ul{list-style:none;margin:0;padding:0}
-.details li{display:flex;align-items:baseline;gap:14px;padding:8px 0;border-bottom:1px solid rgba(5,15,44,.12);font-size:18px;color:#2b3a5e}
-.details li b{font-family:"Barlow Condensed",sans-serif;font-weight:900;font-size:32px;line-height:1;color:var(--navy);min-width:3.4em}
-.details p{margin:0;font-size:18px;color:#2b3a5e}
-.details p.big{font-family:"Barlow Condensed",sans-serif;font-weight:900;font-size:40px;line-height:1;color:var(--navy);margin-bottom:6px}
-.details p.sec{margin-top:14px;font-weight:600;color:var(--navy)}
-.details .btn{display:inline-block;margin-top:18px;padding:12px 22px;background:var(--navy);color:#fff;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:14px}
-@media(max-width:820px){.details{grid-template-columns:1fr;gap:34px;padding:56px 20px 10px}}
-
-.paper{position:relative;overflow:hidden;background:var(--ice);color:var(--navy)}
-.paper .arc{position:absolute;pointer-events:none;width:min(60vw,820px);height:min(60vw,820px);right:calc(min(60vw,820px) * -.82);top:calc(min(60vw,820px) * -.2)}
-.dedic{min-height:44vh;display:flex;align-items:center;justify-content:center;padding:80px 24px;text-align:center;position:relative;z-index:1}
-.dedic p{margin:0;max-width:760px;font-size:clamp(20px,2vw,27px);line-height:1.45;font-weight:500;color:#2b3a5e}
-.dedic p b{color:var(--navy);font-weight:700}
-.dedic small{display:block;margin-bottom:14px;font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--accent);font-weight:700}
-.spread{max-width:1240px;margin:0 auto;padding:70px 32px 100px;position:relative;z-index:1}
-.spread .kick{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:clamp(20px,2vw,28px);letter-spacing:.24em;text-transform:uppercase;color:var(--navy);margin:0 0 40px;border-top:3px solid var(--navy);padding-top:16px}
-.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:4vw;align-items:center}
-.feat img{display:block;width:100%;height:auto}
-.feat .lead{margin:0;font-size:18px;font-weight:600;color:var(--accent);letter-spacing:.02em}
-.feat h2{margin:6px 0 0;font-family:"Barlow Condensed",sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(84px,11vw,176px);line-height:.82;letter-spacing:-.01em;color:var(--navy)}
-.feat p.d{margin:22px 0 0;font-size:19px;line-height:1.55;max-width:34ch;color:#2b3a5e}
-.feat.b{margin-top:90px;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
-.feat.b .tx{order:1;text-align:right}
-.feat.b .tx p.d{margin-left:auto}
-.feat.b .pic{order:2}
-.feat .pic.photo{border-radius:999px 999px 10px 10px;overflow:hidden;box-shadow:0 30px 60px rgba(5,15,44,.25);max-width:460px;justify-self:center;width:100%}
-.feat .pic.photo img{aspect-ratio:920/1030;object-fit:cover}
-.feat .pic.arch{border-radius:999px 999px 12px 12px;overflow:hidden;box-shadow:0 30px 60px rgba(5,15,44,.28);max-width:440px;width:100%;justify-self:center;background:#030a1f}
-.feat .pic.arch img{display:block;width:100%;height:auto}
-.details .soon{margin-top:18px;font-weight:600;font-size:17px;color:var(--navy)}
-.details .btn{text-decoration:none}
-.details li span em{display:block;font-style:normal;font-size:14px;color:var(--accent);font-weight:600}
-.details p.big{border-top:3px solid var(--navy);padding-top:14px}
-.details p.when2{margin-top:10px}
-.feat p.d.sub{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:clamp(26px,2.6vw,38px);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-top:14px}
-.nw{white-space:nowrap}
-.rule{height:3px;background:var(--navy);margin:70px 0 0}
-@media(max-width:820px){
- .dedic{min-height:0;padding:64px 24px 54px}
- .spread{padding:56px 20px 70px}
- .feat,.feat.b{grid-template-columns:1fr;gap:18px}
- .feat.b .tx{order:2;text-align:left}
- .feat.b .tx p.d{margin-left:0}
- .feat.b .pic{order:1}
- .feat .pic{max-width:420px}
- .feat.b .pic{margin-left:auto}
- .feat h2{font-size:24vw}
- .feat.b{margin-top:60px}
- .paper .arc{width:110vw;height:110vw;right:-94vw;top:-62vw}
- .close .d span{display:block;margin-left:0}
- .close .d span::before{content:none}
-}
+.details li{display:flex;align-items:baseline;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);font-size:17px;color:#dbe6ff}
+.details li b{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:38px;line-height:1;color:#fff;min-width:3.1em}
+.details li em{display:block;font-style:normal;font-size:13.5px;font-weight:700;color:var(--sky)}
+.details .soon{margin:18px 0 0;font-weight:700;font-size:14px;letter-spacing:.16em;color:#9fbcf0}
+.details .btn{display:inline-block;margin-top:18px;padding:14px 26px;background:var(--blue);color:#fff;text-decoration:none;font-weight:800;letter-spacing:.12em;font-size:14px;border-radius:4px}
+.details .venue{font-family:"Bebas Neue",Impact,sans-serif;font-size:52px;line-height:.95;margin:0 0 8px}
+.details .grid p{margin:0;color:#dbe6ff;font-size:17px}
+.details .grid p.venue{color:#fff;font-size:52px}
+.details .grid p.when2{margin-top:12px}
+.details .grid p.sec{margin-top:14px;font-weight:700;color:#fff}
+@media(max-width:820px){.details{padding:70px 0 40px}.details .grid{grid-template-columns:1fr;gap:38px}.wrap{padding:0 22px}}
 </style>
-<main class="paper">
-  <section class="details">
-    <div class="col">
-      <h3>The evening</h3>
+<section class="details">
+  <div class="wrap grid">
+    <div>
+      <h3>THE EVENING</h3>
       <ul>
         <li><b>6:00 PM</b>Underwriters reception</li>
         <li><b>6:30 PM</b>Doors open</li>
         <li><b>7:00 PM</b>Program begins</li>
       </ul>
     </div>
-    <div class="col">
-      <h3>Tickets</h3>
+    <div>
+      <h3>TICKETS</h3>
       <ul>
         <li><b>$25</b>Early bird, by December 30</li>
         <li><b>$36</b>Standard</li>
         <li><b>$500</b><span>Underwriters reception<em>Includes meet with Yaniv Hayun</em></span></li>
       </ul>
       <!-- When registration opens: replace the next line with
-           <a class="btn" href="TICKET-LINK">Get tickets</a> -->
-      <p class="soon">Tickets on sale soon</p>
+           <a class="btn" href="TICKET-LINK">GET TICKETS</a> -->
+      <p class="soon">TICKETS ON SALE SOON</p>
     </div>
-    <div class="col">
-      <p class="big">Westin Seattle</p>
+    <div>
+      <h3>&nbsp;</h3>
+      <p class="venue">Westin Seattle</p>
       <p>1900 5th Avenue<br>Seattle, WA 98101</p>
       <p class="when2">Sunday, January 17, 2027</p>
       <p class="sec">Security will be present</p>
     </div>
-  </section>
-  <section class="spread">
-    <p class="kick">An evening of song and inspiration</p>
+  </div>
+</section>
+
+<style>
+/* ================= GUESTS ================= */
+.spread{position:relative;padding:40px 0 110px;background:linear-gradient(180deg,var(--night),var(--deep) 50%,var(--night))}
+.spread .kick{margin:0 0 56px;padding-top:18px;border-top:1px solid var(--line);font-weight:800;font-size:clamp(15px,1.6vw,20px);letter-spacing:.28em;color:var(--ice)}
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:5vw;align-items:center}
+.feat + .feat{margin-top:100px;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.feat.b .tx{order:1;text-align:right}
+.feat.b .pic{order:2}
+.pic{border-radius:999px 999px 12px 12px;overflow:hidden;max-width:440px;width:100%;justify-self:center;background:#030a1f;box-shadow:0 0 0 1px rgba(143,192,255,.25),0 30px 80px rgba(30,120,255,.25)}
+.pic img{display:block;width:100%;height:auto}
+.feat h2{margin:0;font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:clamp(96px,12vw,190px);line-height:.84;color:#fff}
+.feat .sub{margin:18px 0 0;font-weight:800;font-size:clamp(18px,1.8vw,24px);letter-spacing:.24em;color:var(--sky)}
+.feat .d{margin:18px 0 0;font-size:18px;color:var(--soft);font-weight:600}
+@media(max-width:820px){
+ .spread{padding:20px 0 80px}
+ .feat,.feat + .feat{grid-template-columns:1fr;gap:22px}
+ .feat + .feat{margin-top:70px}
+ .feat.b .tx{order:2;text-align:left}
+ .feat.b .pic{order:1}
+ .feat h2{font-size:27vw}
+}
+</style>
+<section class="spread">
+  <div class="wrap">
+    <p class="kick">AN EVENING OF SONG AND INSPIRATION</p>
     <article class="feat a">
-      <div class="pic arch"><img src="img/fried_arch3.webp" alt="Avraham Fried, smiling" width="800" height="960" loading="lazy"></div>
+      <div class="pic"><img src="img/fried_arch3.webp" alt="Avraham Fried, smiling" width="800" height="960" loading="lazy"></div>
       <div class="tx">
         <h2>Avraham<br>Fried</h2>
-        <p class="d sub">In Concert</p>
+        <p class="sub">IN CONCERT</p>
       </div>
     </article>
     <article class="feat b">
@@ -220,26 +232,24 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
         <h2>Yaniv<br>Hayun</h2>
         <p class="d">Heroic Israeli plumber from the Flydubai plane.</p>
       </div>
-      <div class="pic arch"><img src="img/yaniv_arch4.webp" alt="Yaniv Hayun" width="800" height="960" loading="lazy"></div>
+      <div class="pic"><img src="img/yaniv_arch4.webp" alt="Yaniv Hayun" width="800" height="960" loading="lazy"></div>
     </article>
-    <div class="rule"></div>
-  </section>
-</main>
+  </div>
+</section>
 
 <style>
 /* ================= CLOSING ================= */
-.close{background:radial-gradient(ellipse 60% 120% at 50% 0,#0a2a78,var(--ink) 70%);text-align:center;padding:54px 20px 60px}
-.close .t{font-family:"Barlow Condensed",sans-serif;font-weight:900;font-size:40px;letter-spacing:.06em;line-height:1}
-.close .t span{color:var(--red)}
-.close .d{margin:12px 0 0;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:24px;letter-spacing:.06em;text-transform:uppercase}
-.close .d span{display:inline;margin-left:.5em}
-.close .d span::before{content:"· "}
-.close .s{margin:6px 0 0;color:var(--mute);font-size:15px}
-.close .u{margin:18px 0 0;color:var(--red);font-weight:600;letter-spacing:.08em;font-size:14px}
+.close{position:relative;text-align:center;padding:60px 20px 70px;background:radial-gradient(ellipse 50% 120% at 50% 0,rgba(30,120,255,.22),transparent 70%),var(--night)}
+.close::before{content:"";position:absolute;left:10%;right:10%;top:0;height:3px;background:linear-gradient(90deg,transparent,#1e78ff,#6fb0ff,#1e78ff,transparent)}
+.close .t{margin:0;font-family:"Bebas Neue",Impact,sans-serif;font-size:64px;line-height:1;letter-spacing:.04em}
+.close .t span{color:var(--sky)}
+.close .d{margin:10px 0 0;font-weight:700;font-size:16px;letter-spacing:.2em}
+.close .d span{color:var(--sky)}
+@media(max-width:820px){.close .d span{display:block;margin-top:4px}.close .d i{display:none}}
 </style>
 <footer class="close">
-  <div class="t">FOREVER <span>ONE</span></div>
-  <p class="d">Sunday, January 17, 2027 <span>The Westin Seattle</span></p>
+  <p class="t">FOREVER <span>ONE</span></p>
+  <p class="d">SUNDAY, JANUARY 17, 2027 <i>·</i> <span>WESTIN SEATTLE</span></p>
 </footer>
 
 </body>
