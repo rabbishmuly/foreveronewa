@@ -153,8 +153,8 @@ body{margin:0;background:var(--night);color:#fff;font:16px/1.55 Montserrat,syste
 .details .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px}
 .details h3{margin:0 0 16px;padding-top:16px;border-top:3px solid var(--blue);font-weight:800;font-size:15px;letter-spacing:.24em;color:var(--sky)}
 .details ul{list-style:none;margin:0;padding:0}
-.details li{display:flex;align-items:baseline;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);font-size:17px;color:#dbe6ff}
-.details li b{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:38px;line-height:1;color:#fff;min-width:3.1em}
+.details li{display:flex;align-items:center;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:17px;line-height:1.3;color:#dbe6ff}
+.details li b{flex:none;font-family:Montserrat,sans-serif;font-weight:800;font-size:17px;line-height:1.3;color:#fff;min-width:5.6em}
 .details li em{display:block;font-style:normal;font-size:13.5px;font-weight:700;color:var(--sky)}
 .details .soon{margin:18px 0 0;font-weight:700;font-size:14px;letter-spacing:.16em;color:#9fbcf0}
 .details .btn{display:inline-block;margin-top:18px;padding:14px 26px;background:var(--blue);color:#fff;text-decoration:none;font-weight:800;letter-spacing:.12em;font-size:14px;border-radius:4px}
@@ -255,19 +255,26 @@ body{margin:0;background:var(--night);color:#fff;font:16px/1.55 Montserrat,syste
 
 <script>
 {
+  const ink=(txt,font)=>{const c=document.createElement('canvas').getContext('2d');c.font=font;const m=c.measureText(txt);return{adv:m.width,l:-m.actualBoundingBoxLeft,r:m.actualBoundingBoxRight};};
   const fit=()=>{
     document.querySelectorAll('.title').forEach(t=>{
       const o=t.querySelector('.one'); if(!o||!o.offsetWidth) return;
       const cs=getComputedStyle(o);
-      const c=document.createElement('canvas').getContext('2d');
-      c.font=cs.fontWeight+' '+cs.fontSize+' '+cs.fontFamily;
-      const m=c.measureText('ONE');
-      const left=-m.actualBoundingBoxLeft, w=m.actualBoundingBoxLeft+m.actualBoundingBoxRight;
-      t.querySelectorAll('svg').forEach(s=>{s.style.minWidth='0';s.style.width=w+'px';s.style.marginLeft=left+'px'});
+      const O=ink('ONE',cs.fontWeight+' '+cs.fontSize+' '+cs.fontFamily);
+      const w=O.r-O.l;
+      t.querySelectorAll('svg').forEach(s=>{
+        const tx=s.querySelector('text'), ts=getComputedStyle(tx);
+        const fs=parseFloat(ts.fontSize);
+        const T=ink(tx.textContent,ts.fontWeight+' '+fs+'px '+ts.fontFamily);
+        const sc=1000/T.adv;                       /* textLength stretches the advance to 1000 units */
+        const il=T.l*sc, ir=T.r*sc;                /* ink edges in viewBox units */
+        const W=w*1000/(ir-il);                    /* svg width so the ink spans exactly w */
+        s.style.minWidth='0'; s.style.width=W+'px'; s.style.marginLeft=(O.l-il*W/1000)+'px';
+      });
     });
   };
   (document.fonts?document.fonts.ready:Promise.resolve()).then(fit);
-  addEventListener('resize',fit); addEventListener('load',fit);
+  addEventListener('resize',fit); addEventListener('load',fit); setTimeout(fit,1500);
 }
 </script>
 </body>
