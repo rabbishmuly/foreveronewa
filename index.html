@@ -154,6 +154,10 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 .feat .pic.arch img{display:block;width:100%;height:auto}
 .details .soon{margin-top:18px;font-weight:600;font-size:17px;color:var(--navy)}
 .details .btn{text-decoration:none}
+.details li span em{display:block;font-style:normal;font-size:14px;color:var(--accent);font-weight:600}
+.details p.big{border-top:3px solid var(--navy);padding-top:14px}
+.details p.when2{margin-top:10px}
+.feat p.d.sub{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:clamp(26px,2.6vw,38px);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-top:14px}
 .rule{height:3px;background:var(--navy);margin:70px 0 0}
 @media(max-width:820px){
  .dedic{min-height:0;padding:64px 24px 54px}
@@ -177,7 +181,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
     <div class="col">
       <h3>The evening</h3>
       <ul>
-        <li><b>6:00 PM</b>VIP reception</li>
+        <li><b>6:00 PM</b><span>Underwriters reception<em>Includes meet with Yaniv Hayun</em></span></li>
         <li><b>6:30 PM</b>Doors open</li>
         <li><b>7:00 PM</b>Program begins</li>
       </ul>
@@ -187,16 +191,16 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
       <ul>
         <li><b>$25</b>Early bird, by December 30</li>
         <li><b>$36</b>Standard</li>
-        <li><b>$500</b>VIP</li>
+        <li><b>$500</b><span>Underwriters reception<em>Includes meet with Yaniv Hayun</em></span></li>
       </ul>
       <!-- When registration opens: replace the next line with
            <a class="btn" href="TICKET-LINK">Get tickets</a> -->
       <p class="soon">Tickets on sale soon</p>
     </div>
     <div class="col">
-      <h3>Where</h3>
-      <p class="big">The Westin Seattle</p>
-      <p>Sunday, January 17, 2027</p>
+      <p class="big">Westin Seattle</p>
+      <p>1900 5th Avenue<br>Seattle, WA 98101</p>
+      <p class="when2">Sunday, January 17, 2027</p>
       <p class="sec">Security will be present</p>
     </div>
   </section>
@@ -205,14 +209,12 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
     <article class="feat a">
       <div class="pic arch"><img src="img/fried_arch3.webp" alt="Avraham Fried, smiling" width="800" height="960" loading="lazy"></div>
       <div class="tx">
-        <p class="lead">In concert with Jewish superstar</p>
         <h2>Avraham<br>Fried</h2>
-        <p class="d">The beloved voice of Jewish music, live in concert in Seattle.</p>
+        <p class="d sub">In Concert</p>
       </div>
     </article>
     <article class="feat b">
       <div class="tx">
-        <p class="lead">And inspiration from</p>
         <h2>Yaniv<br>Hayun</h2>
         <p class="d">Heroic Israeli plumber from the Flydubai plane.</p>
       </div>
