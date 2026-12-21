@@ -4,120 +4,85 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Forever One: share kit for Chabad centers</title>
+<title>Forever One: share with your community</title>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--night:#02060f;--deep:#040b1d;--card:#0b1733;--blue:#1e78ff;--sky:#8fc0ff;--soft:#c9d7f2;--line:rgba(143,192,255,.18)}
 *{box-sizing:border-box}
-body{margin:0;background:var(--night);color:#fff;font:16px/1.6 Montserrat,system-ui,sans-serif}
+body{margin:0;background:var(--night);color:#fff;font:17px/1.6 Montserrat,system-ui,sans-serif}
 .bh{position:absolute;right:16px;top:12px;margin:0;font-size:14px;opacity:.85}
-.top{position:relative;text-align:center;padding:56px 20px 34px;background:radial-gradient(ellipse 50% 90% at 50% 0,rgba(30,120,255,.28),transparent 70%),var(--deep);border-bottom:3px solid var(--blue)}
-.top .k{margin:0;font-weight:800;font-size:12px;letter-spacing:.24em;color:var(--sky)}
-.top h1{margin:6px 0 0;font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:clamp(52px,9vw,92px);line-height:.9}
+.top{position:relative;text-align:center;padding:52px 20px 30px;background:radial-gradient(ellipse 50% 90% at 50% 0,rgba(30,120,255,.28),transparent 70%),var(--deep);border-bottom:3px solid var(--blue)}
+.top h1{margin:0;font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:clamp(50px,9vw,88px);line-height:.9}
 .top h1 span{color:var(--sky)}
-.top p.d{margin:14px auto 0;max-width:640px;color:var(--soft);font-weight:600}
-main{max-width:1120px;margin:0 auto;padding:40px 22px 80px}
-.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,640px);gap:40px;align-items:start}
-.steps{position:sticky;top:24px}
-h2{margin:0 0 14px;font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:40px;line-height:1;letter-spacing:.02em}
-h2 small{display:block;font-family:Montserrat,sans-serif;font-size:12px;font-weight:800;letter-spacing:.22em;color:var(--sky);margin-bottom:6px}
-.box{background:var(--card);border-top:3px solid var(--blue);border-radius:0 0 12px 12px;padding:22px 22px 20px;margin-bottom:26px}
-ol{margin:0;padding-left:20px}
-ol li{margin:0 0 10px;color:#dbe6ff}
-ol li b{color:#fff}
-.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;background:var(--blue);color:#fff;font:800 14px Montserrat,sans-serif;letter-spacing:.12em;padding:14px 24px;border-radius:999px;text-decoration:none}
+.top p{margin:12px auto 0;max-width:560px;color:var(--soft);font-weight:600}
+main{max-width:1060px;margin:0 auto;padding:36px 20px 80px;display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:40px;align-items:start}
+.box{background:var(--card);border-top:3px solid var(--blue);border-radius:0 0 12px 12px;padding:24px;margin-bottom:24px}
+h2{margin:0 0 16px;font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:38px;line-height:1}
+.step{display:flex;gap:14px;align-items:flex-start;margin:0 0 16px}
+.num{flex:none;width:34px;height:34px;border-radius:50%;background:var(--blue);display:grid;place-items:center;font-weight:800}
+.step p{margin:4px 0 0;color:#dbe6ff}
+.step b{color:#fff}
+.btn{display:inline-flex;align-items:center;border:0;cursor:pointer;background:var(--blue);color:#fff;font:800 14px Montserrat,sans-serif;letter-spacing:.12em;padding:13px 22px;border-radius:999px;text-decoration:none;margin-top:8px}
 .btn.ghost{background:transparent;box-shadow:inset 0 0 0 2px var(--sky);color:var(--sky)}
-.row{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0 4px}
-.ok{display:none;margin-left:6px;font-weight:700;color:#7dffb0;font-size:14px}
-.ok.on{display:inline}
-.note{font-size:14px;color:var(--soft)}
-textarea{width:100%;min-height:150px;background:var(--night);color:#dbe6ff;border:1px solid var(--line);border-radius:8px;padding:12px;font:14px/1.5 Montserrat,sans-serif;resize:vertical}
-.frame{background:#02060f;border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px var(--line),0 30px 80px rgba(30,120,255,.2)}
-.frame iframe{display:block;width:100%;height:1360px;border:0}
-.tabs{display:flex;gap:8px;margin-bottom:12px}
-.tabs button{flex:1;cursor:pointer;background:transparent;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:9px 12px;font:700 13px Montserrat,sans-serif;letter-spacing:.08em}
-.tabs button.on{background:var(--blue);border-color:var(--blue);color:#fff}
-.frame.phone{max-width:390px;margin:0 auto}
-.links p{margin:6px 0;font-size:14px;color:var(--soft)}
-.links a{color:var(--sky);font-weight:700;word-break:break-all}
-.img{display:block;width:100%;border-radius:8px;margin:6px 0 12px}
-@media(max-width:900px){.grid{grid-template-columns:1fr}.steps{position:static}.frame iframe{height:1500px}}
+.ok{display:none;margin-left:10px;font-weight:700;color:#7dffb0;font-size:14px}.ok.on{display:inline}
+.small{font-size:14px;color:var(--soft);margin:18px 0 0;padding-top:16px;border-top:1px solid var(--line)}
+.small button{color:var(--sky);background:none;border:0;padding:0;font:inherit;font-weight:700;cursor:pointer;text-decoration:underline}
+textarea{width:100%;min-height:200px;background:var(--night);color:#dbe6ff;border:1px solid var(--line);border-radius:8px;padding:12px;font:15px/1.5 Montserrat,sans-serif;resize:vertical}
+.img{display:block;width:100%;border-radius:8px}
+.prev{position:sticky;top:20px}
+.prev .lab{margin:0 0 10px;font-weight:800;font-size:12px;letter-spacing:.22em;color:var(--sky);text-align:center}
+.frame{border-radius:22px;overflow:hidden;border:8px solid #1a2440;background:#02060f}
+.frame iframe{display:block;width:100%;height:760px;border:0}
+@media(max-width:880px){main{grid-template-columns:1fr}.prev{position:static}}
 </style>
 </head>
 <body>
 <header class="top">
   <p class="bh">ב"ה</p>
-  <p class="k">FOR SHLUCHIM IN WASHINGTON STATE</p>
-  <h1>FOREVER <span>ONE</span> SHARE KIT</h1>
-  <p class="d">A ready-made email for your community, plus a short message for WhatsApp and a picture for social media. Every "Get Tickets" button goes straight to the ticket checkout. Pick whichever option below fits how you send email.</p>
+  <h1>FOREVER <span>ONE</span></h1>
+  <p>Share it with your community: a ready-made email, a WhatsApp message and a picture. All ticket links go straight to the checkout.</p>
 </header>
 
-<main class="grid">
-  <section class="steps">
+<main>
+  <section>
     <div class="box">
-      <h2><small>OPTION 1 · EMAIL PROGRAMS THAT TAKE HTML</small>Send the email</h2>
-      <p class="note" style="margin:0 0 12px">For Chabad One Communicator, Mailchimp, Constant Contact and similar programs.</p>
-      <ol>
-        <li>Click the blue <b>Copy email code</b> button below. You'll see "Copied" next to it.</li>
-        <li>In your email program, start a <b>new email</b> and choose the option to write it in <b>HTML / code</b>. In Mailchimp it's "Code your own", in Constant Contact "Custom Code". In other programs look for a button that says <b>HTML</b>, <b>Code</b>, <b>Source</b> or <b>&lt;/&gt;</b>.</li>
-        <li>Click inside the empty code box and <b>paste</b> (Cmd+V on a Mac, Ctrl+V on Windows).</li>
-        <li>Subject line: <b>You're invited: Avraham Fried &amp; Yaniv Hayun in Seattle</b></li>
-        <li><b>Send a test to yourself</b> first and open it on your phone. Then send it to your list.</li>
-      </ol>
-      <div class="row">
-        <button class="btn" data-copy="html">COPY EMAIL CODE</button><span class="ok" id="ok-html">Copied ✓</span>
-      </div>
+      <h2>Send the email</h2>
+      <div class="step"><div class="num">1</div><div><p><b>Open the email</b> on your computer.</p><a class="btn" href="/email/" target="_blank">OPEN THE EMAIL</a></div></div>
+      <div class="step"><div class="num">2</div><div><p>Press <b>Cmd + A</b>, then <b>Cmd + C</b> to copy it.<br><span style="color:var(--soft);font-size:15px">On Windows: Ctrl + A, then Ctrl + C</span></p></div></div>
+      <div class="step"><div class="num">3</div><div><p>Start a <b>new email</b> in Gmail, Outlook or any email program, click in the message area and press <b>Cmd + V</b> (Ctrl + V). Add a subject and send.</p><button class="btn ghost" data-copy="subj">COPY SUBJECT LINE</button><span class="ok" id="ok-subj">Copied ✓</span></div></div>
+      <p class="small">Sending with Mailchimp, Constant Contact or Chabad One Communicator? <button data-copy="html">Copy the email code</button><span class="ok" id="ok-html">Copied ✓</span> and paste it into the program's HTML or code editor.</p>
     </div>
 
     <div class="box">
-      <h2><small>OPTION 2 · GMAIL, OUTLOOK, APPLE MAIL</small>Copy and paste</h2>
-      <ol>
-        <li>Click <b>Open the email</b> below. It opens in a new tab.</li>
-        <li>Press <b>Cmd+A</b> then <b>Cmd+C</b> (on Windows: Ctrl+A, then Ctrl+C).</li>
-        <li>Start a new email and press <b>Cmd+V</b> (Ctrl+V) in the message area. The design and buttons come with it.</li>
-        <li>Add the subject line and your recipients, and send.</li>
-      </ol>
-      <div class="row"><a class="btn ghost" href="/email/" target="_blank">OPEN THE EMAIL</a></div>
-    </div>
+      <h2>WhatsApp or text</h2>
+      <textarea id="msg" readonly>The Chabad Centers of WA State present FOREVER ONE: an evening of song & courage!
 
-    <div class="box">
-      <h2><small>WHATSAPP · TEXT · SOCIAL</small>Short message</h2>
-      <textarea id="msg" readonly>The Chabad Centers of WA State present FOREVER ONE: an evening of song, Jewish pride, courage & unity!
+🎤 Avraham Fried, live in concert
+⭐ Yaniv Hayun, heroic Israeli plumber from the flydubai flight
 
-Avraham Fried, live in concert
-Yaniv Hayun, the heroic Israeli plumber from the flydubai flight
-
-Sunday, January 17, 2027
-Westin Seattle, 1900 5th Ave
-6:30 PM doors open · 7:00 PM program
+📅 Sunday, January 17, 2027
+📍 Westin Seattle
 
 Early bird tickets $25 through December 30
-Get tickets: https://foreveronewa.com/tickets/
-More info: https://foreveronewa.com</textarea>
-      <div class="row"><button class="btn" data-copy="msg">COPY MESSAGE</button><span class="ok" id="ok-msg">Copied ✓</span></div>
+🎟️ https://foreveronewa.com/tickets/</textarea>
+      <button class="btn" data-copy="msg">COPY MESSAGE</button><span class="ok" id="ok-msg">Copied ✓</span>
     </div>
 
     <div class="box">
-      <h2><small>FOR INSTAGRAM, FACEBOOK, WHATSAPP STATUS</small>Picture</h2>
-      <img class="img" src="/share-v11.jpg" alt="Forever One with Avraham Fried and Yaniv Hayun">
-      <div class="row"><a class="btn ghost" href="/share-v11.jpg" download="Forever-One.jpg">DOWNLOAD PICTURE</a></div>
-    </div>
-
-    <div class="box links">
-      <h2><small>LINKS</small>Good to have</h2>
-      <p>Tickets: <a href="https://foreveronewa.com/tickets/" target="_blank">foreveronewa.com/tickets</a></p>
-      <p>Website: <a href="https://foreveronewa.com" target="_blank">foreveronewa.com</a></p>
+      <h2>Picture for social media</h2>
+      <img class="img" src="/share-v12.jpg" alt="Forever One with Avraham Fried and Yaniv Hayun">
+      <a class="btn ghost" href="/share-v12.jpg" download="Forever-One.jpg">DOWNLOAD PICTURE</a>
     </div>
   </section>
 
-  <section>
-    <h2><small>PREVIEW</small>The email</h2>
-    <div class="tabs"><button class="on" data-w="desk">COMPUTER</button><button data-w="phone">PHONE</button></div>
-    <div class="frame" id="frame"><iframe src="/email/" title="Forever One email preview" loading="lazy"></iframe></div>
-  </section>
+  <aside class="prev">
+    <p class="lab">THE EMAIL ON A PHONE</p>
+    <div class="frame"><iframe src="/email/" title="Forever One email preview"></iframe></div>
+  </aside>
 </main>
 
 <script>
+const subject="You're invited: Avraham Fried & Yaniv Hayun in Seattle";
 let html='';
 fetch('/email/').then(r=>r.text()).then(t=>{html=t;}).catch(()=>{});
 const flash=id=>{const e=document.getElementById(id);e.classList.add('on');setTimeout(()=>e.classList.remove('on'),2200);};
@@ -126,12 +91,10 @@ const copy=async(text,id)=>{
   catch(e){const t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();flash(id);}
 };
 document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{
-  if(b.dataset.copy==='html'){ if(!html){try{html=await (await fetch('/email/')).text();}catch(e){}} copy(html,'ok-html'); }
+  const k=b.dataset.copy;
+  if(k==='html'){ if(!html){try{html=await (await fetch('/email/')).text();}catch(e){}} copy(html,'ok-html'); }
+  else if(k==='subj') copy(subject,'ok-subj');
   else copy(document.getElementById('msg').value,'ok-msg');
-}));
-document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
-  document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));
-  document.getElementById('frame').classList.toggle('phone',b.dataset.w==='phone');
 }));
 </script>
 </body>
