@@ -13,13 +13,13 @@
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://foreveronewa.com/share-v11.jpg">
-<meta property="og:description" content="Avraham Fried and Yaniv Hayun. Sunday, January 17, 2027, Westin Seattle. Tickets on sale soon.">
+<meta property="og:description" content="Avraham Fried and Yaniv Hayun. Sunday, January 17, 2027, Westin Seattle. Tickets on sale now.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 :root{--night:#02060f;--deep:#040b1d;--blue:#1e78ff;--sky:#8fc0ff;--ice:#cfe0ff;--soft:#c9d7f2;--line:rgba(143,192,255,.18)}
 *{box-sizing:border-box}
-html{background:var(--night)}
+html{background:var(--night);scroll-behavior:smooth}
 body{margin:0;background:var(--night);color:#fff;font:16px/1.55 Montserrat,system-ui,sans-serif;overflow-x:hidden}
 .nw{white-space:nowrap}
 @keyframes sweepL{from{transform:rotate(14deg)}to{transform:rotate(4deg)}}
@@ -88,6 +88,8 @@ body{margin:0;background:var(--night);color:#fff;font:16px/1.55 Montserrat,syste
 .rule{z-index:3;height:calc(3 * var(--u));border-radius:2px;background:linear-gradient(90deg,#1e78ff,#6fb0ff 50%,#1e78ff);transform-origin:0 50%;animation:draw 1.4s cubic-bezier(.2,.7,.2,1) 1s both}
 .bar{z-index:3;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
 .bar p{margin:0;font-weight:700;letter-spacing:.18em}
+.getbtn{z-index:4;display:inline-block;font-weight:800;letter-spacing:.16em;color:#fff;text-decoration:none;background:var(--blue);border-radius:999px;box-shadow:0 0 0 1px rgba(143,192,255,.35),0 8px 30px rgba(30,120,255,.45);transition:background .2s,transform .2s}
+.getbtn:hover{background:#3a8cff;transform:translateY(-1px)}
 </style>
 <header class="hero">
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="fvg" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#fff"/><stop offset="1" stop-color="#b8d4ff"/></linearGradient></defs></svg>
@@ -127,7 +129,7 @@ body{margin:0;background:var(--night);color:#fff;font:16px/1.55 Montserrat,syste
     <div class="rule" style="left:calc(104*var(--u));right:calc(104*var(--u));top:calc(826*var(--u))" aria-hidden="true"></div>
     <div class="bar" style="left:calc(104*var(--u));right:calc(104*var(--u));top:calc(844*var(--u))">
       <p class="u" style="--fs:22">SUNDAY, JANUARY 17, 2027</p>
-      <p class="u" style="--fs:14;font-weight:600;letter-spacing:.14em;color:#9fbcf0">TICKETS ON SALE SOON</p>
+      <a class="getbtn u" href="#tickets" style="--fs:14;padding:calc(12*var(--u)) calc(26*var(--u));align-self:center">GET TICKETS</a>
       <p class="u" style="--fs:22;color:var(--sky)">WESTIN SEATTLE</p>
     </div>
   </div>
@@ -153,11 +155,11 @@ body{margin:0;background:var(--night);color:#fff;font:16px/1.55 Montserrat,syste
       <p class="last u" style="--fs:30">YANIV HAYUN</p>
       <p class="cap u" style="--fs:10;margin-top:calc(4*var(--u))">HEROIC ISRAELI PLUMBER<br>FROM THE FLYDUBAI FLIGHT</p>
     </div>
-    <div class="rule" style="left:calc(22*var(--u));right:calc(22*var(--u));top:calc(712*var(--u))" aria-hidden="true"></div>
-    <div style="left:calc(22*var(--u));right:calc(22*var(--u));top:calc(730*var(--u));text-align:center;z-index:3">
+    <div class="rule" style="left:calc(22*var(--u));right:calc(22*var(--u));top:calc(698*var(--u))" aria-hidden="true"></div>
+    <div style="left:calc(22*var(--u));right:calc(22*var(--u));top:calc(714*var(--u));text-align:center;z-index:3">
       <p class="u" style="--fs:17;margin:0;font-weight:700;letter-spacing:.16em">SUNDAY, JANUARY 17, 2027</p>
       <p class="u" style="--fs:17;margin:calc(6*var(--u)) 0 0;font-weight:700;letter-spacing:.16em;color:var(--sky)">WESTIN SEATTLE</p>
-      <p class="u" style="--fs:11.5;margin:calc(10*var(--u)) 0 0;font-weight:600;letter-spacing:.14em;color:#9fbcf0">TICKETS ON SALE SOON</p>
+      <a class="getbtn u" href="#tickets" style="--fs:13;margin-top:calc(12*var(--u));padding:calc(11*var(--u)) calc(30*var(--u))">GET TICKETS</a>
     </div>
   </div>
 </header>
@@ -199,9 +201,7 @@ body{margin:0;background:var(--night);color:#fff;font:16px/1.55 Montserrat,syste
         <li><b>$36</b>Standard</li>
         <li><b>$500</b><span>Underwriters reception<em>Includes meet with Yaniv Hayun</em></span></li>
       </ul>
-      <!-- When registration opens: replace the next line with
-           <a class="btn" href="TICKET-LINK">GET TICKETS</a> -->
-      <p class="soon">TICKETS ON SALE SOON</p>
+      <a class="btn" href="#tickets">GET TICKETS</a>
     </div>
     <div>
       <h3 class="blank" aria-hidden="true"></h3>
@@ -209,6 +209,27 @@ body{margin:0;background:var(--night);color:#fff;font:16px/1.55 Montserrat,syste
       <p>1900 5th Avenue<br>Seattle, WA 98101</p>
       <p class="when2">Sunday, January 17, 2027</p>
       <p class="sec">Security will be present</p>
+    </div>
+  </div>
+</section>
+
+<style>
+/* ================= BUY TICKETS ================= */
+.buy{position:relative;padding:30px 0 100px;background:var(--night);scroll-margin-top:0}
+.buy .kick{margin:0 0 10px;text-align:center;font-family:"Bebas Neue",Impact,sans-serif;font-size:clamp(48px,6vw,76px);line-height:1;color:#fff}
+.buy .kick span{color:var(--sky)}
+.buy .note{margin:0 0 34px;text-align:center;font-weight:700;font-size:14px;letter-spacing:.16em;color:var(--soft)}
+.buy .card{max-width:760px;margin:0 auto;background:#fff;color:#111;border-radius:14px;padding:10px;box-shadow:0 0 0 1px rgba(143,192,255,.3),0 30px 90px rgba(30,120,255,.28)}
+.buy .card .tt-widget-fallback a{color:var(--blue)}
+@media(max-width:820px){.buy{padding:10px 0 70px}.buy .card{padding:4px;border-radius:10px}}
+</style>
+<section class="buy" id="tickets">
+  <div class="wrap">
+    <h2 class="kick">GET YOUR <span>TICKETS</span></h2>
+    <p class="note">SECURE CHECKOUT · BRING YOUR TICKET ON YOUR PHONE OR PRINTED</p>
+    <div class="card">
+<!-- Ticket Tailor Widget. Paste this into your website where you want the widget to appear. Do not change the code or the widget may not work properly. -->
+<div class="tt-widget"><div class="tt-widget-fallback"><p><a href="https://www.tickettailor.com/all-tickets/chabadofseattle/?ref=website_widget&show_search_filter=true&show_date_filter=true&show_sort=true" target="_blank">Click here to buy tickets</a><br /><small><a href="https://www.tickettailor.com?rf=wdg_366790" class="tt-widget-powered">Sell tickets online with Ticket Tailor</a></small></p></div><script src="https://cdn.tickettailor.com/js/widgets/min/widget.js" data-url="https://www.tickettailor.com/all-tickets/chabadofseattle/?ref=website_widget&show_search_filter=true&show_date_filter=true&show_sort=true" data-type="inline" data-inline-minimal="true" data-inline-show-logo="false" data-inline-bg-fill="true" data-inline-inherit-ref-from-url-param="" data-inline-ref="website_widget"></script></div><!-- End of Ticket Tailor Widget -->
     </div>
   </div>
 </section>
@@ -268,6 +289,7 @@ body{margin:0;background:var(--night);color:#fff;font:16px/1.55 Montserrat,syste
 <footer class="close">
   <p class="t">FOREVER <span>ONE</span></p>
   <p class="d">SUNDAY, JANUARY 17, 2027 <i>·</i> <span>WESTIN SEATTLE</span></p>
+  <p><a class="getbtn" href="#tickets" style="margin-top:26px;padding:14px 34px;font-size:14px">GET TICKETS</a></p>
 </footer>
 
 <script>
