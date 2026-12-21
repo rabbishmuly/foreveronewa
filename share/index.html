@@ -43,13 +43,20 @@ textarea{width:100%;min-height:200px;background:var(--night);color:#dbe6ff;borde
 .frame{border-radius:22px;overflow:hidden;border:8px solid #1a2440;background:#02060f}
 .frame iframe{display:block;width:100%;height:760px;border:0}
 @media(max-width:880px){main{grid-template-columns:1fr}.prev{position:static}}
+.soc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:end}
+.soc figure{margin:0}
+.soc img{display:block;width:100%;border-radius:8px;box-shadow:0 0 0 1px rgba(143,192,255,.18)}
+.soc figcaption{margin-top:10px;font-size:14px;line-height:1.45;color:#dbe6ff}
+.soc figcaption b{display:block;color:#fff;font-size:15px}
+.soc .btn{margin-top:10px;padding:10px 16px;font-size:12px}
+@media(max-width:600px){.soc{grid-template-columns:1fr}.soc figure{max-width:320px}}
 </style>
 </head>
 <body>
 <header class="top">
   <p class="bh">ב"ה</p>
   <h1>FOREVER <span>ONE</span></h1>
-  <p>Share it with your community: a ready-made email, a WhatsApp message and a flyer. All ticket links go straight to the checkout.</p>
+  <p>Share it with your community: a ready-made email, a WhatsApp message, a flyer and social media posts. All ticket links go straight to the checkout.</p>
 </header>
 
 <main>
@@ -84,6 +91,15 @@ Early bird tickets $30 through December 30
       <a class="btn ghost" href="/Forever-One-Flyer.pdf?v=3" download="Forever-One-Flyer.pdf" style="margin-left:8px">PRINT VERSION (PDF)</a>
     </div>
 
+    <div class="box">
+      <h2>Social media</h2>
+      <div class="soc">
+        <figure><img src="/social/Forever-One-Post-Square.jpg" alt="Square post"><figcaption><b>Facebook post</b>Square</figcaption><a class="btn ghost" href="/social/Forever-One-Post-Square.jpg" download>DOWNLOAD</a></figure>
+        <figure><img src="/social/Forever-One-Post-Tall.jpg" alt="Tall post"><figcaption><b>Instagram post</b>Tall, shows biggest in the feed</figcaption><a class="btn ghost" href="/social/Forever-One-Post-Tall.jpg" download>DOWNLOAD</a></figure>
+        <figure><img src="/social/Forever-One-Story.jpg" alt="Story"><figcaption><b>Stories &amp; WhatsApp status</b>Instagram, Facebook, WhatsApp</figcaption><a class="btn ghost" href="/social/Forever-One-Story.jpg" download>DOWNLOAD</a></figure>
+      </div>
+      <p class="small">Tip: Instagram posts can't have clickable links, so put foreveronewa.com in your bio or add a link sticker to your Story. On Facebook, paste the link right in the post.</p>
+    </div>
   </section>
 
   <aside class="prev">
