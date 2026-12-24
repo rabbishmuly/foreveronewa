@@ -66,7 +66,7 @@ textarea{width:100%;min-height:200px;background:var(--night);color:#dbe6ff;borde
   <section>
     <div class="box">
       <h2>Send the email</h2>
-      <div class="step"><div class="num">1</div><div><p><b>Open the email</b> on your computer.</p><a class="btn" href="/email/" target="_blank">OPEN THE EMAIL</a></div></div>
+      <div class="step"><div class="num">1</div><div><p><b>Open the email</b> on your computer.</p><a class="btn" href="/email/?v=5" target="_blank">OPEN THE EMAIL</a></div></div>
       <div class="step"><div class="num">2</div><div><p>Press <b>Cmd + A</b>, then <b>Cmd + C</b> to copy it.<br><span style="color:var(--soft);font-size:15px">On Windows: Ctrl + A, then Ctrl + C</span></p></div></div>
       <div class="step"><div class="num">3</div><div><p>Start a <b>new email</b> in Gmail, Outlook or any email program, click in the message area and press <b>Cmd + V</b> (Ctrl + V). Add a subject and send.</p><button class="btn ghost" data-copy="subj">COPY SUBJECT LINE</button><span class="ok" id="ok-subj">Copied ✓</span></div></div>
       <p class="small">Sending with Mailchimp or Constant Contact? <button data-copy="html">Copy the email code</button><span class="ok" id="ok-html">Copied ✓</span> and paste it into the program's HTML or code editor.</p>
@@ -131,14 +131,14 @@ Early bird tickets $30 through December 30
 
   <aside class="prev">
     <p class="lab">THE EMAIL ON A PHONE</p>
-    <div class="frame"><iframe src="/email/" title="Forever One email preview"></iframe></div>
+    <div class="frame"><iframe src="/email/?v=5" title="Forever One email preview"></iframe></div>
   </aside>
 </main>
 
 <script>
 const subject="You're invited: Avraham Fried & Yaniv Hayun in Seattle";
 let html='';
-fetch('/email/').then(r=>r.text()).then(t=>{html=t;}).catch(()=>{});
+fetch('/email/?v=5').then(r=>r.text()).then(t=>{html=t;}).catch(()=>{});
 const flash=id=>{const e=document.getElementById(id);e.classList.add('on');setTimeout(()=>e.classList.remove('on'),2200);};
 const copy=async(text,id)=>{
   try{await navigator.clipboard.writeText(text);flash(id);}
@@ -146,7 +146,7 @@ const copy=async(text,id)=>{
 };
 document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{
   const k=b.dataset.copy;
-  if(k==='html'||k==='html2'){ if(!html){try{html=await (await fetch('/email/')).text();}catch(e){}} copy(html,k==='html2'?'ok-html2':'ok-html'); }
+  if(k==='html'||k==='html2'){ if(!html){try{html=await (await fetch('/email/?v=5')).text();}catch(e){}} copy(html,k==='html2'?'ok-html2':'ok-html'); }
   else if(k==='subj'||k==='subj2') copy(subject,k==='subj2'?'ok-subj2':'ok-subj');
   else copy(document.getElementById('msg').value,'ok-msg');
 }));
