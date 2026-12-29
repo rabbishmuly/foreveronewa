@@ -64,6 +64,15 @@ textarea{width:100%;min-height:200px;background:var(--night);color:#dbe6ff;borde
 
 <main>
   <section>
+    <div class="box" style="box-shadow:inset 0 0 0 2px #1e78ff">
+      <h2>New: Early bird reminder</h2>
+      <p style="margin-top:0"><b>Send today.</b> It says the $30 early bird ends <b>tomorrow, December 30</b>.</p>
+      <a class="btn" href="/email/early-bird/?v=1" target="_blank">OPEN THE EMAIL</a>
+      <button class="btn ghost" data-copy="ebhtml">COPY EMAIL CODE</button><span class="ok" id="ok-ebhtml">Copied ✓</span>
+      <div style="margin-top:10px"><button class="btn ghost" data-copy="ebsubj">COPY SUBJECT LINE</button><span class="ok" id="ok-ebsubj">Copied ✓</span></div>
+      <p class="small">Send it the same way as the first email: the steps below work for Gmail, Outlook, Mailchimp and Chabad One Communicator.</p>
+    </div>
+
     <div class="box">
       <h2>Send the email</h2>
       <div class="step"><div class="num">1</div><div><p><b>Open the email</b> on your computer.</p><a class="btn" href="/email/?v=5" target="_blank">OPEN THE EMAIL</a></div></div>
@@ -144,9 +153,14 @@ const copy=async(text,id)=>{
   try{await navigator.clipboard.writeText(text);flash(id);}
   catch(e){const t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();flash(id);}
 };
+const ebSubject="Early bird ends tomorrow: $30 tickets for Forever One";
+let ebhtml='';
+fetch('/email/early-bird/?v=1').then(r=>r.text()).then(t=>{ebhtml=t;}).catch(()=>{});
 document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{
   const k=b.dataset.copy;
-  if(k==='html'||k==='html2'){ if(!html){try{html=await (await fetch('/email/?v=5')).text();}catch(e){}} copy(html,k==='html2'?'ok-html2':'ok-html'); }
+  if(k==='ebhtml'){ if(!ebhtml){try{ebhtml=await (await fetch('/email/early-bird/?v=1')).text();}catch(e){}} copy(ebhtml,'ok-ebhtml'); }
+  else if(k==='ebsubj') copy(ebSubject,'ok-ebsubj');
+  else if(k==='html'||k==='html2'){ if(!html){try{html=await (await fetch('/email/?v=5')).text();}catch(e){}} copy(html,k==='html2'?'ok-html2':'ok-html'); }
   else if(k==='subj'||k==='subj2') copy(subject,k==='subj2'?'ok-subj2':'ok-subj');
   else copy(document.getElementById('msg').value,'ok-msg');
 }));
