@@ -161,9 +161,9 @@ let ebhtml='';
 fetch('/email/early-bird/?v=1').then(r=>r.text()).then(t=>{ebhtml=t;}).catch(()=>{});
 document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{
   const k=b.dataset.copy;
-  if(k==='ebhtml'||k==='ebhtml2'){ if(!ebhtml){try{ebhtml=await (await fetch('/email/early-bird/?v=1')).text();}catch(e){}} k==='ebhtml2'?copy(bodyOnly(ebhtml),'ok-ebhtml2'):copy(ebhtml,'ok-ebhtml'); }
+  if(k==='ebhtml'||k==='ebhtml2'){ if(!ebhtml){try{ebhtml=await (await fetch('/email/early-bird/?v=1')).text();}catch(e){}} copy(bodyOnly(ebhtml),k==='ebhtml2'?'ok-ebhtml2':'ok-ebhtml'); }
   else if(k==='ebsubj'||k==='ebsubj2') copy(ebSubject,k==='ebsubj2'?'ok-ebsubj2':'ok-ebsubj');
-  else if(k==='html'||k==='html2'){ if(!html){try{html=await (await fetch('/email/?v=5')).text();}catch(e){}} k==='html2'?copy(bodyOnly(html),'ok-html2'):copy(html,'ok-html'); }
+  else if(k==='html'||k==='html2'){ if(!html){try{html=await (await fetch('/email/?v=5')).text();}catch(e){}} copy(bodyOnly(html),k==='html2'?'ok-html2':'ok-html'); }
   else if(k==='subj'||k==='subj2') copy(subject,k==='subj2'?'ok-subj2':'ok-subj');
   else copy(document.getElementById('msg').value,'ok-msg');
 }));
